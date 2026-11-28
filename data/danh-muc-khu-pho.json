@@ -658,7 +658,8 @@
       "Ấp Tân Khai",
       "Ấp Tân Tiến",
       "Ấp Tân Hòa",
-      "Ấp Tân Đông 1"
+      "Ấp Tân Đông 1",
+      "Phòng Kinh tế"
     ],
     "loai_don_vi": "Xã"
   },
@@ -939,7 +940,9 @@
       "Đường Trần Văn Hý",
       "khu phố Bình Đông 2",
       "Đường Nguyễn Văn Trưng",
-      "Toàn bộ đường Châu Văn Bảy"
+      "Toàn bộ đường Châu Văn Bảy",
+      "Toàn bộ đường Nguyễn Văn Khánh",
+      "TRƯỜNG MẦM NON TÂN AN - Số 02 Lê Văn Yên khu phố Nhơn Thuận"
     ]
   },
   "TN-KHANHHAU": {
@@ -1144,7 +1147,9 @@
       "Đường Huỳnh Văn Gấm Đường Huỳnh Việt Thanh",
       "từ đầu đường quốc lộ 62 đến đầu đường Huỳnh Văn Gấm",
       "Đường Huỳnh Hữu Thống",
-      "Đoàn Nghệ thuật cải lương Vàm Cỏ - 398A Quốc lộ 1"
+      "Đoàn Nghệ thuật cải lương Vàm Cỏ - 398A Quốc lộ 1",
+      "TRUNG TÂM KHUYẾN NÔNG VÀ DỊCH VỤ NÔNG NGHIỆP TỈNH TÂY NINH - 31 Quốc lộ 62",
+      "KTX Trường Cao Đẳng Nghề Long An - Số 60 Quốc lộ 1"
     ]
   },
   "TN-MYTHANH": {
@@ -1855,7 +1860,8 @@
       "thuộc ấp Lộc Tiền",
       "Khu vực trên đường Nguyễn Thị Sáng",
       "Khu vực trên đường Phước Lâm-Mỹ Lộc ( gần Trường Mẫu Giáo Trường Bình)",
-      "thuộc ấp Kê Mỹ"
+      "thuộc ấp Kê Mỹ",
+      "Khu vực từ Cổng Ấp Văn Hóa Thuận Tây 1 đi vào đường Tây Bắc (500m)"
     ]
   },
   "TN-PHUOCVINHTAY": {
@@ -2099,7 +2105,9 @@
       "Đường Thạnh Trị - Lâm Trường",
       "Đường Kinh Đòn Dông",
       "ấp Gò Dưa",
-      "Đường QL 62 đoạn Cầu Mộc Hóa đến Ngã 4 Bình Hiệp"
+      "Đường QL 62 đoạn Cầu Mộc Hóa đến Ngã 4 Bình Hiệp",
+      "Đường QL 62 đoạn từ Ngã 4 Bình Hiệp đến Tiểu Đoàn 1",
+      "Ấp Ông Nhan Tây và Ấp Bình Tân"
     ]
   },
   "TN-BINHPHONGTHANH": {
@@ -2994,7 +3002,10 @@
       "Đường 831F (từ đường 831B đến Bến Xe Khánh Hưng) ấp Gò Châu Mai",
       "Đường Bờ Nam Sông Long Khốt (gần kênh T2)",
       "Đường Kinh Thái kỳ",
-      "Đường Bờ Nam Sông Long Khốt (gần kênh CDC Thái Trị)"
+      "Đường Bờ Nam Sông Long Khốt (gần kênh CDC Thái Trị)",
+      "Đường Bờ Bắc Kinh Hưng Điền (về phía Rạch Bàu Nâu)",
+      "Cặp Kênh Hưng Điền",
+      "gần CDC Tà Nu"
     ]
   },
   "TN-HUNGDIEN": {
@@ -3126,7 +3137,8 @@
       "- Khu vực cặp kênh 79: Đoạn từ nhà Chú Nô đến hết tuyến dân cư Ấp Cà Dăm cũ. ấp Vĩnh Ân",
       "Vàm Gừa",
       "Khu vực Đường tỉnh 837B: từ nhà cô Nguyễn Thị Nhành đến nhà chú Ngô Văn Hùng",
-      "ấp Vĩnh Bửu"
+      "ấp Vĩnh Bửu",
+      "Khu vực cặp bờ đông kênh Ngang: Đoạn từ nhà chú Ba Của đến nhà anh Hai Tân. ấp Võ Văn Be"
     ]
   },
   "TN-CHAU": {
@@ -3533,7 +3545,8 @@
       "Đường từ ngã 3 Mỹ Lợi đến cống ngã 3 Mỹ Lợi",
       "Đường Ấp 2 Mỹ Thạnh Đông từ tạp hóa Mini đến Ao Sen Mười Dũng",
       "Đường Ấp 1 Mỹ Thạnh Đông Khu vực nhà 6 Nựng",
-      "khu vực nhà Ông Tần"
+      "khu vực nhà Ông Tần",
+      "Đường vô Xóm Điều từ nhà Ông Toàn đến trạm cấp Nước xóm Điều Ấp Voi"
     ]
   },
   "TN-TANTAP": {
@@ -3737,7 +3750,8 @@
       "cặp Đườnh tỉnh 817: ấp Thạnh Phú",
       "Khu vực từ Cầu Kênh Maren đến Cầu Cả Sáu",
       "cặp Đườnh tỉnh 817: ấp Cả Sáu",
-      "Khu vực từ Cầu Cả Sáu đến CDC Thạnh Phước"
+      "Khu vực từ Cầu Cả Sáu đến CDC Thạnh Phước",
+      "Khu vực Kênh 19/5"
     ]
   },
   "TN-NHONNINH": {
@@ -4443,7 +4457,9 @@
       "đến Ủy Ban",
       "Ấp Tân hòa",
       "Đường tỉnh 839 từ vật liệu xây dựng Chường Chinh đến Đường biên giới",
-      "Ấp ấp Hòa Tây"
+      "Ấp ấp Hòa Tây",
+      "Đường Bình Hòa Nam từ Vật liệu xây dựng Thoại Mai đến đầu đường tuyến số 10",
+      "ấp Thanh Hoà"
     ],
     "loai_don_vi": "Xã"
   },
