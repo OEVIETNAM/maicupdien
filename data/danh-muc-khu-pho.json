@@ -118,7 +118,8 @@
       "Khu phố Ninh Phúc",
       "Khu phố Ninh An",
       "Khu phố",
-      "Khu phố Tân Lập"
+      "Khu phố Tân Lập",
+      "Đường Bời Lời khu phố Ninh Thọ"
     ],
     "loai_don_vi": "Phường"
   },
@@ -1861,7 +1862,8 @@
       "Khu vực trên đường Nguyễn Thị Sáng",
       "Khu vực trên đường Phước Lâm-Mỹ Lộc ( gần Trường Mẫu Giáo Trường Bình)",
       "thuộc ấp Kê Mỹ",
-      "Khu vực từ Cổng Ấp Văn Hóa Thuận Tây 1 đi vào đường Tây Bắc (500m)"
+      "Khu vực từ Cổng Ấp Văn Hóa Thuận Tây 1 đi vào đường Tây Bắc (500m)",
+      "Khu vực từ đầu đường Phước Lâm-Mỹ Lộc ( phía HL.20) đến Cầu Hội"
     ]
   },
   "TN-PHUOCVINHTAY": {
@@ -2107,7 +2109,8 @@
       "ấp Gò Dưa",
       "Đường QL 62 đoạn Cầu Mộc Hóa đến Ngã 4 Bình Hiệp",
       "Đường QL 62 đoạn từ Ngã 4 Bình Hiệp đến Tiểu Đoàn 1",
-      "Ấp Ông Nhan Tây và Ấp Bình Tân"
+      "Ấp Ông Nhan Tây và Ấp Bình Tân",
+      "Đường QL62 đoạn từ Tiểu Đoàn 1 đến TT Nghiên Cứu"
     ]
   },
   "TN-BINHPHONGTHANH": {
@@ -2220,7 +2223,8 @@
       "Trạm Chiếu sáng 4 ĐT 830",
       "1 phần ấp 6 An Thạnh",
       "Ấp 1A An Thạn",
-      "Ấp 2 An Thạnh"
+      "Ấp 2 An Thạnh",
+      "Ấp Bến Lức 10"
     ]
   },
   "TN-LUONGHOA": {
@@ -2477,7 +2481,8 @@
       "ĐT 826 đoạn từ Bia tưởng niệm Xóm Chùa đến Cây Xăng Kim Liên thuộc ấp Xóm Chùa (ấp Xóm Chùa cũ)",
       "ĐT 826 đoạn từ Ngã 3 Tân Lân đến Bia tưởng niệm Xóm Chùa thuộc ấp Xóm Chùa (ấp Xóm Chùa",
       "Nhà Thờ cũ)",
-      "Ấp Xóm Mới"
+      "Ấp Xóm Mới",
+      "Ấp Phước Yên"
     ]
   },
   "TN-RACHKIEN": {
@@ -2934,7 +2939,8 @@
       "Đường Kênh Rạch Bay đá (gần cầu bê tông)",
       "Đường bắc Sông Vàm Cỏ Tây (từ qua cầu Kênh Liên kết đến CDC Tuyên Bình Tây và đường Kênh Đầu Sấu ấp Cả Rưng",
       "Đường 831 gần cầu Bình Châu",
-      "Cặp Kênh Đầu Sấu - ấp Cả Rưng"
+      "Cặp Kênh Đầu Sấu - ấp Cả Rưng",
+      "Đường Kinh Cả Gừa"
     ]
   },
   "TN-VINHHUNG": {
@@ -3060,7 +3066,8 @@
       "Hộ nuôi cá Trần Vũ Linh",
       "Trạm: T41/2 TB THT Lê Văn Cộp và T41/3 TB THT Lê Văn Cộp",
       "- Khu vực cặp kênh Sông Trăng: Đoạn từ Cầu T7 đến Cầu Kênh T5. ấp Sông Trăng",
-      "Ấp Hà Thanh"
+      "Ấp Hà Thanh",
+      "Khu vực cặp kênh 79: Đoạn từ Cầu 79 đến gần Cơ sở Nước Đá Thủy Ngân. ấp Ba Gò"
     ]
   },
   "TN-TANHUNG": {
@@ -4481,7 +4488,8 @@
       "Ấp Ông Rèn",
       "Ấp Rạch Đào",
       "Ấp Cầu Ngang",
-      "Toàn"
+      "Toàn",
+      "ĐT 826B Ấp Đông"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5494,5 +5502,23 @@
       "hẻm 29 đường Nguyễn Thị Hạnh"
     ],
     "loai_don_vi": "Phường"
+  },
+  "TN-MYLOCDENKHOBAICOCTANHUNGPHAT": {
+    "ten_phuong": "Mỹ Lộc đến Kho bải cọc Tân Hùng Phát",
+    "ten_huyen": "Cần Giuộc",
+    "ma_dien_luc": "PB0604",
+    "khu_pho": [
+      "Khu vực từ Trạm Y Tế"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-HUNGDIENCUKHUVUCGANTRUONGTIEUHOC": {
+    "ten_phuong": "Hưng điền cũ: Khu vực gần Trường Tiểu học",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "+ Khu vực cụm dân cư"
+    ],
+    "loai_don_vi": "Xã"
   }
 }
