@@ -426,7 +426,10 @@
       "Ấp 5",
       "Ấp Trảng Trai",
       "Ấp Suối Bà Chiêm",
-      "Ấp 2"
+      "Ấp 2",
+      "Ấp 3",
+      "Ấp Tân Thuận",
+      "Ấp Cây Khế"
     ],
     "loai_don_vi": "Xã"
   },
@@ -844,7 +847,8 @@
       "- Ấp Bảo",
       "Cao Su",
       "Long Tân",
-      "Ấp Long Hưng"
+      "Ấp Long Hưng",
+      "Ấp Long Phi"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1150,7 +1154,11 @@
       "Đường Huỳnh Hữu Thống",
       "Đoàn Nghệ thuật cải lương Vàm Cỏ - 398A Quốc lộ 1",
       "TRUNG TÂM KHUYẾN NÔNG VÀ DỊCH VỤ NÔNG NGHIỆP TỈNH TÂY NINH - 31 Quốc lộ 62",
-      "KTX Trường Cao Đẳng Nghề Long An - Số 60 Quốc lộ 1"
+      "KTX Trường Cao Đẳng Nghề Long An - Số 60 Quốc lộ 1",
+      "BẢO TÀNG TỈNH TÂY NINH - Quốc lộ 1",
+      "Trung tâm Văn hóa Nghệ thuật tỉnh Tây Ninh - Số 9 Trương Định",
+      "Ngân hàng Thương mại Cổ phần Sài Gòn - Số 60 Nguyễn Trung Trực",
+      "VIỆN KIỂM SÁT NHÂN DÂN TỈNH TÂY NINH - Số 14 tuyến tránh QL1"
     ]
   },
   "TN-MYTHANH": {
@@ -1776,7 +1784,8 @@
       "Khu vực từ đầu đường Xóm Lá đến Tiệm tạp hóa Xuân Thành( đường ĐT.826C)",
       "Khu vực từ Tiệm tạp hóa Xuân Thành đến Phòng khám bệnh Nội Tổng Quá và Chuẩn đoán Y Khoa Sài Gòn( đường ĐT.826C)",
       "Khu vực từ Phòng khám bệnh Nội Tổng Quá và Chuẩn đoán Y Khoa Sài Gòn đến Cửa hàng Áo Cưới Anh Em( đường ĐT.826C)",
-      "Khu vực KDC Thái Sơn ( giáp Ranh KCN Long Hậu 3)"
+      "Khu vực KDC Thái Sơn ( giáp Ranh KCN Long Hậu 3)",
+      "Khu vực từ Vòng Xoay Tân Kim đến đầu hẻm 350 (QL.50)"
     ]
   },
   "TN-MYLOC": {
@@ -1899,7 +1908,8 @@
       "thuộc ấp Long An 2",
       "Khu vực từ Trạm 110kV Tân Tập đến Ngã Tư Chợ Trạm ( Đường ĐT.830)",
       "thuộc ấp Tây Phú",
-      "Khu vực trên đường Đê Ấp 3A ( gần Đình Thiếc)"
+      "Khu vực trên đường Đê Ấp 3A ( gần Đình Thiếc)",
+      "Khu vực đầu đường Ấp 3 Long An"
     ]
   },
   "TN-MOCHOA": {
@@ -2260,7 +2270,8 @@
       "Chiếu sáng 7 ĐT 830",
       "Chiếu sáng 8 ĐT 830",
       "Chiếu sáng 9 ĐT 830",
-      "Đường ĐT 830C từ Ngã 5 Tân Bửu đến Cống Ông Cốm Ấp 2"
+      "Đường ĐT 830C từ Ngã 5 Tân Bửu đến Cống Ông Cốm Ấp 2",
+      "Ấp 10 Lương Hòa"
     ]
   },
   "TN-MYYEN": {
@@ -2761,7 +2772,8 @@
       "ấp An Thuỷ",
       "Đường nội Ô trên khu Dân cự thị trấn Hiệp Hoà",
       "ấp Văn Hiệp",
-      "Đường Tân phú Hậu Nghĩa từ sân Banh đến  Kênh Nổi"
+      "Đường Tân phú Hậu Nghĩa từ sân Banh đến  Kênh Nổi",
+      "Đại lý vật tư Nông Nghiệp 3 Công đến tiệm tạp hóa 6 Tài"
     ]
   },
   "TN-ANNINH": {
@@ -2940,7 +2952,9 @@
       "Đường bắc Sông Vàm Cỏ Tây (từ qua cầu Kênh Liên kết đến CDC Tuyên Bình Tây và đường Kênh Đầu Sấu ấp Cả Rưng",
       "Đường 831 gần cầu Bình Châu",
       "Cặp Kênh Đầu Sấu - ấp Cả Rưng",
-      "Đường Kinh Cả Gừa"
+      "Đường Kinh Cả Gừa",
+      "Cặp Kênh Bàu Đước",
+      "Đường 831B từ đối diện Kinh Bàu Đước đến gần Trung Tâm Y Tế Vĩnh Hưng"
     ]
   },
   "TN-VINHHUNG": {
@@ -2978,7 +2992,8 @@
       "Đường Rạch Cà Na (đoạn trong Cầu Rạch Cà Na) - ấp Vĩnh Thuận",
       "Ấp Chiến Thắng (cặp Kênh 28",
       "Ấp đối diện Nghĩa trang)",
-      "Đường Tỉnh 831 gần cầu N1"
+      "Đường Tỉnh 831 gần cầu N1",
+      "ấp Vĩnh Thuận"
     ]
   },
   "TN-KHANHHUNG": {
@@ -3067,7 +3082,9 @@
       "Trạm: T41/2 TB THT Lê Văn Cộp và T41/3 TB THT Lê Văn Cộp",
       "- Khu vực cặp kênh Sông Trăng: Đoạn từ Cầu T7 đến Cầu Kênh T5. ấp Sông Trăng",
       "Ấp Hà Thanh",
-      "Khu vực cặp kênh 79: Đoạn từ Cầu 79 đến gần Cơ sở Nước Đá Thủy Ngân. ấp Ba Gò"
+      "Khu vực cặp kênh 79: Đoạn từ Cầu 79 đến gần Cơ sở Nước Đá Thủy Ngân. ấp Ba Gò",
+      "TỔ HỢP TÁC BƠM ĐIỆN VÕ THANH PHONG. ấp Ngã Tư",
+      "Tổ hợp tác bơm điện Tập đoàn 2. ấp Ngã Tư"
     ]
   },
   "TN-TANHUNG": {
@@ -3111,7 +3128,10 @@
       "Hồng Sến 2",
       "Trần Hưng Đạo",
       "Đốc Binh Kiều",
-      "Phan Đình Giót. ấp gò thuyền"
+      "Phan Đình Giót. ấp gò thuyền",
+      "Thuế tỉnh Tây Ninh (Thuế cơ sở 6). ấp Gò Thuyền",
+      "Đường D13",
+      "Trung tâm Y tế Khu vực Tân Hưng. ấp Gò Thuyền"
     ]
   },
   "TN-VINHCHAU": {
@@ -3485,7 +3505,14 @@
       "Tổ hợp tác bơm điện Chín Hùng",
       "Hộ sản xuất Nguyễn Văn Anh",
       "+ Khu vực cặp kênh Đìa Việt: Đoạn qua cầu Kênh Đìa Việt đến gần khu vực cầu Kênh Cã Trấp. Ấp Hưng Thạnh",
-      "+ Khu vực cặp kênh T35: Đoạn qua khu vực cụm dân cư Hưng Thạnh cũ đến cầu kênh KT35. ấp Gò Gòn"
+      "+ Khu vực cặp kênh T35: Đoạn qua khu vực cụm dân cư Hưng Thạnh cũ đến cầu kênh KT35. ấp Gò Gòn",
+      "Trạm bơm ấp 5 Vĩnh Châu B. ấp Vĩnh Châu B",
+      "Ban Quản Lý Dự Án Đầu Tư Xây Dựng Huyện Tân Hưng. ấp Hưng Thanh",
+      "Tổ Hợp tác Hòa Phát. ấp Vĩnh Châu B",
+      "Tổ hợp tác Bơm điện Tổ Số 24. ấp Thạnh Hưng",
+      "Tổ hợp tác Vĩnh Phát. ấp Gò Cái Bô",
+      "HỢP TÁC XÃ NÔNG NGHIỆP THẠNH PHÁT - TH. ấp Thạnh Hưng",
+      "HSX TRẦN VĂN TÀI. ấp Thạnh Hưng"
     ]
   },
   "TN-DONGTHANH": {
@@ -3714,7 +3741,11 @@
       "Ấp 10 (ấp 18",
       "Ấp 20. 21 cũ)",
       "Ấp 6 (ấp 11 cũ)",
-      "Ấp 21 cũ)"
+      "Ấp 21 cũ)",
+      "Đường Lê Hồng Phong",
+      "đường Hồ Văn Huê",
+      "HL 22 đoạn từ ngã 3 Tân Ân đến bến đò Bà Nhờ",
+      "HL 24 đoạn từ ngã 3 Tân Chánh đến đầu lộ Tân Chánh thuộc Ấp 1"
     ]
   },
   "TN-THANHPHUOC": {
@@ -4238,7 +4269,8 @@
       "khu vực Kinh Bảy Thước (đoạn từ Cầu Kinh Hậu đến Cầu Thanh Niên)",
       "Kinh Đạo",
       "Kinh Quy và Trại giam Thạnh Hòa",
-      "thuộc ấp Kiến Bình"
+      "thuộc ấp Kiến Bình",
+      "Toàn bộ"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5518,6 +5550,47 @@
     "ma_dien_luc": "PB0613",
     "khu_pho": [
       "+ Khu vực cụm dân cư"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-BAYTHUOCXACANDUOC": {
+    "ten_phuong": "Bảy thuộc xã Cần Đước",
+    "ten_huyen": "Cần Đước",
+    "ma_dien_luc": "PB0607",
+    "khu_pho": [
+      "QL 50",
+      "Đường Trần Hưng Đạo",
+      "Võ Thị Sáu",
+      "Hồ Văn Huê",
+      "HL 21 đoạn từ trạm 110kV Cần Đước đến ngã 4 Xóm Chày đến bến đò"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-NONGNGHIEPVINHPHAT": {
+    "ten_phuong": "Nông Nghiệp Vĩnh Phát",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "Hợp Tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-NONGNGHIEPTHANHPHAT": {
+    "ten_phuong": "Nông nghiệp Thạnh Phát",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "Hợp tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-ANLUCLONGDENNGATUTHANHPHULONG": {
+    "ten_phuong": "An Lục Long đến Ngã tư Thanh Phú Long",
+    "ten_huyen": "Tầm Vu",
+    "ma_dien_luc": "PB0614",
+    "khu_pho": [
+      "Đường TL 827A",
+      "từ Đảng Ủy"
     ],
     "loai_don_vi": "Xã"
   }
