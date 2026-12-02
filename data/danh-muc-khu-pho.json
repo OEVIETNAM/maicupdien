@@ -389,7 +389,9 @@
       "Ấp Tân Hiệp",
       "Ấp Hội Thạnh",
       "Ấp Hội Thắng",
-      "Ấp Hội An"
+      "Ấp Hội An",
+      "Ấp Thạnh Phú",
+      "Ấp Thạnh An"
     ],
     "loai_don_vi": ""
   },
@@ -1307,7 +1309,14 @@
       "Khu vực ấp Tân Thành",
       "- Ấp Nhị Thành 1",
       "Ấp Thủ Khoa Thừa 1 (đoạn từ Chợ mới đến Cầu Xây)",
-      "Khu vực Đường Nguyễn Thị Ba (từ Bách Hoá Xanh đến Hẻm Nhà Thiếu Nhi củ) ấp Thủ Khoa Thừa 2"
+      "Khu vực Đường Nguyễn Thị Ba (từ Bách Hoá Xanh đến Hẻm Nhà Thiếu Nhi củ) ấp Thủ Khoa Thừa 2",
+      "Khu vực dọc Quốc Lộ 1A (đoạn từ Vòng Xoay Nghĩa Trang Liệt Sĩ đến chân Cầu Voi)",
+      "Ấp Bình Thạnh 2 (khu vực từ Ngã ba Bà Phổ đến nhà Trọ 68)",
+      "ấp Bình Thạnh 1 (khu vực từ Ngã ba Bà Phổ đến nhà trọ Chà Bay và nhà ông Mười Đồng)",
+      "- Ấp Bình Thạnh 2",
+      "- Ấp Thủ Khoa Thừa 1",
+      "Khu vực dọc Lộ Bình Ảnh (đoạn từ Ngã Ba Bình Ảnh đến chân KCN Hoà Bình)",
+      "Khu vực Khu dân cư Hoà Bình"
     ]
   },
   "TN-TANLONG": {
@@ -2234,7 +2243,8 @@
       "1 phần ấp 6 An Thạnh",
       "Ấp 1A An Thạn",
       "Ấp 2 An Thạnh",
-      "Ấp Bến Lức 10"
+      "Ấp Bến Lức 10",
+      "Nguyễn Trung Trực từ Cống Thuận Đạo đến cống Rạch Chanh ấp Bến Lức 8"
     ]
   },
   "TN-LUONGHOA": {
@@ -2351,7 +2361,8 @@
       "Đường ĐT 830D và QL1A Ấp 1",
       "Đường Mỹ Yên- Thanh Phú",
       "Cơ sở Cộng Hòa Ấp Chánh",
-      "ấp 7B"
+      "ấp 7B",
+      "Đường tỉnh 835 từ cầu Long Khê  đến Ngã Ba Phước Lợi  - Ấp Phước Lợi"
     ]
   },
   "TN-THANHLOI": {
@@ -2546,7 +2557,8 @@
       "ĐT 835 đoạn từ Cống Long Hòa đến Ngã 4 Xoài Đôi (Ấp Đồng Tâm",
       "Minh Thiện cũ)",
       "Ấp Long Trạch",
-      "ĐT 827D (Khu vực từ ngã 4 Ngân Hàng đến chùa Long Nghĩa) thuộc ấp Long Hòa"
+      "ĐT 827D (Khu vực từ ngã 4 Ngân Hàng đến chùa Long Nghĩa) thuộc ấp Long Hòa",
+      "ĐT 835 (khu vực Cống Long Hòa) ấp Long Trạch (Ấp Đồng Tâm cũ)"
     ]
   },
   "TN-LONGCANG": {
@@ -2604,7 +2616,9 @@
       "1 phần",
       "14",
       "15 KCN Thuận Đạo MR)",
-      "Ấp Long Cang"
+      "Ấp Long Cang",
+      "ấp Rạch Chanh",
+      "- ĐT 835 đoạn từ Cống Long Hòa đến Cầu Long Khê và ĐT 835D đoạn từ Cống Long Hòa đến Ngã 4 Phước Vân thuộc ấp An Thuận ( ấp 12"
     ]
   },
   "TN-TANTRU": {
@@ -4119,7 +4133,10 @@
     "khu_pho": [
       "Toàn bộ ấp Bình Thạnh 3",
       "ấp Nhị Thành 1",
-      "ấp Nhị Thành 3"
+      "ấp Nhị Thành 3",
+      "Khu vực dọc Quốc Lộ 1A (đoạn từ Vòng Xoay Nghĩa Trang Liệt Sĩ đến chân Cầu Voi)",
+      "ấp Bình Thạnh 2",
+      "Bình Thạnh 3"
     ],
     "loai_don_vi": "Xã"
   },
