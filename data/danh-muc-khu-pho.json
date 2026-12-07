@@ -4748,7 +4748,8 @@
       "Khu vực từ Cống Bến Kè đến cầu Bến Kè QL 62",
       "Khu vực từ Km19+500 đến Km20 Quốc Lộ 62: ấp Cả Ràng",
       "Khu vực từ Km18+500 đến Km19 Quốc Lộ 62: ấp Tân Đông",
-      "Khu vực từ Km18 đến Km18+500 Quốc Lộ 62: ấp Tân Đông"
+      "Khu vực từ Km18 đến Km18+500 Quốc Lộ 62: ấp Tân Đông",
+      "Một phần"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5810,5 +5811,14 @@
       "KDC"
     ],
     "loai_don_vi": "Phường"
+  },
+  "TN-TANTANTAY": {
+    "ten_phuong": "Tân Tân Tây",
+    "ten_huyen": "Thạnh Hóa",
+    "ma_dien_luc": "PB0611",
+    "khu_pho": [
+      "Một phần"
+    ],
+    "loai_don_vi": "Xã"
   }
 }
