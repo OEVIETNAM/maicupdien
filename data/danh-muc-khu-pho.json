@@ -560,7 +560,8 @@
       "Ấp Xóm Ruộng (tổ 23",
       "Ấp tổ 24)",
       "Ấp Xóm Ruộng (trừ tổ 23",
-      "Ấp An Lộc"
+      "Ấp An Lộc",
+      "Ấp Bình Lợi (trừ tổ 5)"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1174,7 +1175,10 @@
       "Quốc lộ 1A Tuyến tránh Khu phố Bình Cư 2",
       "Đường Trương Thị Sáu",
       "Tuyến tránh Quốc lộ 1",
-      "Đường Nguyễn Thị Hạnh và KDC Đại Dương"
+      "Đường Nguyễn Thị Hạnh và KDC Đại Dương",
+      "đường Cau Văn Lầu",
+      "BỘ CHỈ HUY QUÂN SỰ TỈNH TÂY NINH - 175 Quốc lộ 62",
+      "THUẾ TỈNH TÂY NINH ( THUẾ CƠ SỞ 1 TỈNH TÂY NINH ) - 25 Nguyễn An Ninh"
     ]
   },
   "TN-MYTHANH": {
@@ -1566,7 +1570,16 @@
       "thuộc ấp Tân Điền",
       "Khu vực trên đường Nguyễn Thị Chanh",
       "Khu vực trên đường Hai Tặng Ba Sắc",
-      "Khu vực trên đường Phạm Thị Nhiều"
+      "Khu vực trên đường Phạm Thị Nhiều",
+      "Khu vực trên đường Kênh 5 Mênh ( gần ngã tư Đường Bờ Chùa)",
+      "Khu vực trên đường ĐT.835B ( từ tiệm Điện nước Ba Điệp đến Đại lý bia nước ngọt Út Oanh)",
+      "Khu vực trên đường ĐT.835B ( gần đầu đường Ấp Trong)",
+      "Khu vực ngã tư giữa đường Kênh 5 Mênh và đường Bờ Chùa",
+      "Khu vực gần ngã tư giữa đường Long Khánh và đường Kênh 6 Mét",
+      "thuộc ấp Long Khánh",
+      "Khu vực trên đường Bờ Hủ Tiếu ( gần Chi hội sinh vật Cảnh Phước Hậu)",
+      "Khu vực gần ngã ba giữa đường đường Kênh 6 Mét và đường Bờ Bao Cầu Đen",
+      "Khu vực trên đường Mỹ Lộc Phước Hậu ( đoạn từ đầu đường Năm Hoàng đến Miếu Hai Bà Trưng)"
     ]
   },
   "TN-CANGIUOC": {
@@ -1825,7 +1838,10 @@
       "Khu vực KDC Thái Sơn ( giáp Ranh KCN Long Hậu 3)",
       "Khu vực từ Vòng Xoay Tân Kim đến đầu hẻm 350 (QL.50)",
       "Khu vực gần Chùa Vĩnh Long_QL50 thuộc ấp Kim Điền",
-      "Khu vực từ Trường THCS Nguyễn Thị Bảy đến cuối đường Lê Văn Thuộc"
+      "Khu vực từ Trường THCS Nguyễn Thị Bảy đến cuối đường Lê Văn Thuộc",
+      "Khu vực gần vòng xoay Trường Bình ( đường tránh QL50)",
+      "Khu vực gần Nhà hàng Hương Đồng ( đường tránh QL50)",
+      "Khu vực ngã tư Ngã Tư Gia Bảo đến đầu Cầu Cần Giuộc Mới( đường tránh QL50)"
     ]
   },
   "TN-MYLOC": {
@@ -1959,7 +1975,8 @@
       "Khu vực từ Trạm 110kV Tân Tập đến Ngã Tư Chợ Trạm ( Đường ĐT.830)",
       "thuộc ấp Tây Phú",
       "Khu vực trên đường Đê Ấp 3A ( gần Đình Thiếc)",
-      "Khu vực đầu đường Ấp 3 Long An"
+      "Khu vực đầu đường Ấp 3 Long An",
+      "Khu vực từ Ngã Tư Đông Thạnh đến Ngã Tư Chợ Trạm ( Đường ĐT.830)"
     ]
   },
   "TN-MOCHOA": {
@@ -2556,7 +2573,8 @@
       "Ấp Phước Yên",
       "1 phần",
       "QL50 đoạn từ Chùa Phước Thiện đến Nhà may Xuân thuộc Ấp Phước Đông",
-      "QL50 đoạn từ Nhà may Xuân đến quán café Tám Nghiêm thuộc Ấp Phước Đông"
+      "QL50 đoạn từ Nhà may Xuân đến quán café Tám Nghiêm thuộc Ấp Phước Đông",
+      "Bên tay trái QL50 đoạn từ Cây Xăng Phước Đông đến Ngã 3 Kinh thuộc Ấp Phước Đông"
     ]
   },
   "TN-RACHKIEN": {
@@ -3070,7 +3088,9 @@
       "Đường Tỉnh 831 gần cầu N1",
       "ấp Vĩnh Thuận",
       "Đường 831B từ Trung Tâm Y Tế Vĩnh Hưng đến giáp chợ Bàu Sậy",
-      "1 phần đường 3/2"
+      "1 phần đường 3/2",
+      "khu vực Đường Gò Bà Sáu",
+      "Kinh KT6"
     ]
   },
   "TN-KHANHHUNG": {
@@ -3175,7 +3195,9 @@
       "Trạm T24A TB Lê Xuân Trường",
       "Trạm T44/1 TB Châm Rồ",
       "Trạm T01 TB KT9-2",
-      "Trạm T20P/2 TB Kênh 1000"
+      "Trạm T20P/2 TB Kênh 1000",
+      "Cập kênh 79 và kênh Cái",
+      "ấp Ngã Tư và cập Kênh Cả Bát thuộc ấp Ba Gò"
     ]
   },
   "TN-TANHUNG": {
@@ -3629,7 +3651,9 @@
       "Trạm T78B/1 HT Trần Quốc Toàn",
       "Trạm T56/1 TB KT3",
       "Trạm T49/1 Trương Như Toản",
-      "Trạm T15A/2 THT Dương Hải Nhớ"
+      "Trạm T15A/2 THT Dương Hải Nhớ",
+      "Cập kênh T5 và Kênh Cả Bát",
+      "Cập kênh 79"
     ]
   },
   "TN-DONGTHANH": {
@@ -3874,7 +3898,8 @@
       "Bên trái QL50 đoạn từ trạm điện 110 KV Cần Đước đến Bách hóa Xanh thuộc Ấp 2",
       "QL50 đoạn từ trạm điện 110 KV Cần Đước đến Chùa Phước Thiện thuộc Ấp 2",
       "Toàn bộ KDC Thắng Lợi",
-      "ấp 3 (ấp 3 cũ)"
+      "ấp 3 (ấp 3 cũ)",
+      "Ấp 1"
     ]
   },
   "TN-THANHPHUOC": {
@@ -4801,7 +4826,8 @@
       "1p",
       "Ấp Thôi Môi",
       "1 phần",
-      "TT văn hóa"
+      "TT văn hóa",
+      "Ấp Bùng Binh"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5781,7 +5807,8 @@
     "ten_huyen": "Vĩnh Hưng",
     "ma_dien_luc": "PB0612",
     "khu_pho": [
-      "Đường 831B từ gần"
+      "Đường 831B từ gần",
+      "Đường 831B từ gần UB"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5818,6 +5845,24 @@
     "ma_dien_luc": "PB0611",
     "khu_pho": [
       "Một phần"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-PHUOCLYDENDUONGAPTRONG": {
+    "ten_phuong": "Phước Lý đến đường Ấp Trong)",
+    "ten_huyen": "Cần Giuộc",
+    "ma_dien_luc": "PB0604",
+    "khu_pho": [
+      "Khu vực trên đường ĐT.835B ( từ cổng chào"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-MYLEDENCAUBATUONGAPTANTRACH": {
+    "ten_phuong": "Mỹ Lệ đến Cầu Bà Tượng ấp Tân Trạch",
+    "ten_huyen": "Cần Đước",
+    "ma_dien_luc": "PB0607",
+    "khu_pho": [
+      "Đưởng tỉnh 830 từ UBND"
     ],
     "loai_don_vi": "Xã"
   }
