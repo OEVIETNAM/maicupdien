@@ -1178,7 +1178,9 @@
       "Đường Nguyễn Thị Hạnh và KDC Đại Dương",
       "đường Cau Văn Lầu",
       "BỘ CHỈ HUY QUÂN SỰ TỈNH TÂY NINH - 175 Quốc lộ 62",
-      "THUẾ TỈNH TÂY NINH ( THUẾ CƠ SỞ 1 TỈNH TÂY NINH ) - 25 Nguyễn An Ninh"
+      "THUẾ TỈNH TÂY NINH ( THUẾ CƠ SỞ 1 TỈNH TÂY NINH ) - 25 Nguyễn An Ninh",
+      "Khu vực dọc QL 62",
+      "Kp Tân Xuân 1"
     ]
   },
   "TN-MYTHANH": {
@@ -2630,7 +2632,10 @@
       "ĐT 827D (Khu vực từ ngã 4 Ngân Hàng đến chùa Long Nghĩa) thuộc ấp Long Hòa",
       "ĐT 835 (khu vực Cống Long Hòa) ấp Long Trạch (Ấp Đồng Tâm cũ)",
       "ĐT 826 Ấp Long Hòa",
-      "ĐT835 Ấp Long Trạch"
+      "ĐT835 Ấp Long Trạch",
+      "ĐT 826 từ Ngã 4 Chợ Kiến đến Công Viên Long Hòa cũ",
+      "ĐT 826",
+      "835 từ  Ngã 4 Xoài Đôi hướng về Cống Long Hòa 300m bên tay trái"
     ]
   },
   "TN-LONGCANG": {
@@ -3127,7 +3132,8 @@
       "Cặp Kênh Hưng Điền",
       "gần CDC Tà Nu",
       "toàn bộ ấp Gò Châu Mai",
-      "đường cặp kinh Hưng Điền"
+      "đường cặp kinh Hưng Điền",
+      "Khu vực gần UB"
     ]
   },
   "TN-HUNGDIEN": {
@@ -3899,7 +3905,8 @@
       "QL50 đoạn từ trạm điện 110 KV Cần Đước đến Chùa Phước Thiện thuộc Ấp 2",
       "Toàn bộ KDC Thắng Lợi",
       "ấp 3 (ấp 3 cũ)",
-      "Ấp 1"
+      "Ấp 1",
+      "Đường Hồ Văn Huê đoạn từ Điện lực Cần Đước đến Cầu 30/4 thuộc Ấp 1"
     ]
   },
   "TN-THANHPHUOC": {
@@ -4363,7 +4370,8 @@
       "ĐT 827D Khu vực nhà chú Tư Định thuộc ấp Trạch Định",
       "Ấp Trạch Định",
       "ĐT 826 Ấp Chợ Mỹ",
-      "ĐT 830 Ấp Vạn Phước"
+      "ĐT 830 Ấp Vạn Phước",
+      "- ĐT 830 đoạn từ Cầu Bà Tượng đến Ngã 3 Năm Ảnh"
     ],
     "loai_don_vi": "Xã"
   },
