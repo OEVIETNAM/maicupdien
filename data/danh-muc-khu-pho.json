@@ -121,7 +121,8 @@
       "Khu phố Tân Lập",
       "Đường Bời Lời khu phố Ninh Thọ",
       "Khu phố Ninh Hoà",
-      "Khu phố Hiệp Thạnh"
+      "Khu phố Hiệp Thạnh",
+      "Khu phố Đồng Cỏ Đỏ"
     ],
     "loai_don_vi": "Phường"
   },
@@ -888,7 +889,8 @@
       "- Ấp Thuận Tây",
       "Ấp Bến",
       "Âp Bến Đình",
-      "ấp B"
+      "ấp B",
+      "Ấp Thuận Chánh Bàu Gõ"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1347,7 +1349,8 @@
       "Toàn bộ Giếng G10",
       "Toàn bộ Giếng G7",
       "Toàn bộ Giếng G8",
-      "Toàn bộ Giếng G9"
+      "Toàn bộ Giếng G9",
+      "Một phần"
     ]
   },
   "TN-TANLONG": {
@@ -1504,7 +1507,8 @@
       "Ấp Sò Đo",
       "1 phần Ấp Tân Hội",
       "1p ấp Đức Ngãi 1",
-      "Ấp Tân Hòa"
+      "Ấp Tân Hòa",
+      "1 phần Ấp Bến Long"
     ]
   },
   "TN-PHUOCLY": {
@@ -2013,7 +2017,20 @@
       "Khu vực trên đường Ấp 3 Long An hướng ra Cống Mồng Gà",
       "Khu vực trên đường Trần Văn Nghĩa ( đoạn từ Tạp hóa nhà trọ Năm Nga đến đầu đường Liên ấp 1-2 )",
       "Khu vực trên đường Liên ấp 1-2",
-      "Khu vực cuối đường Nguyễn Thị Bài"
+      "Khu vực cuối đường Nguyễn Thị Bài",
+      "Khu vực đoạn giữa đường Đê Phú Thạnh",
+      "thuộc ấp Phú Thạnh",
+      "Khu vực trên đường ĐT.826C ( đoạn Cầu Rạch Ván)",
+      "Khu vực đoạn giữa đường Voi Đồn",
+      "Khu vực từ đường ĐT.826C vào đường Ông Nhu ( 500 mét)",
+      "Khu vực cuối đường Voi Đồn",
+      "Khu vực đoạn giữa đường Đê Ấp 3A",
+      "Khu vực từ Cây xăng Petrolimex_cửa hàng 33 đến Phòng khám đa khoa kỹ thuật cao  Sài Gòn-Long Phụng ( ĐT.830)",
+      "Khu vực từ đầu đường Bào Hòa đến Cây xăng Phước Vĩnh Tây( ĐT. 826C )",
+      "Khu vực từ Cây xăng Phước Vĩnh Tây đến Cổng ấp văn hóa ấp 2 Phước Vĩnh Tây ( ĐT. 826C )",
+      "thuộc ấp 2",
+      "Khu vực gần cuối đường Cầu Kinh",
+      "thuộc ấp 1"
     ]
   },
   "TN-MOCHOA": {
@@ -2168,7 +2185,9 @@
       "Đường 30/4",
       "đường Hùng Vương",
       "Khu Phố 1 và Khu Phố 4",
-      "Đường QL 62 đoàn từ Quán Tứ Diễm  đến Cầu Mộc Hóa"
+      "Đường QL 62 đoàn từ Quán Tứ Diễm  đến Cầu Mộc Hóa",
+      "Đường Lê Lợi Nối Dài",
+      "đôàn Trường Cấp 3 ( cũ ) Khu phố 1"
     ]
   },
   "TN-BINHHIEP": {
@@ -3534,7 +3553,9 @@
       "(khu vực chợ Hòa Phú) ấp Đa Phú",
       "Đường đan (khu vực Xóm Vườn)",
       "Đường An Thạnh (khu vực sau Chợ Hòa Phú)",
-      "Đường An Thạnh (khu vực gần Cầu Phú Trung)"
+      "Đường An Thạnh (khu vực gần Cầu Phú Trung)",
+      "Đường đan",
+      "Đường Lộ Dừa (khu vực đầu kênh Bảy Thước)"
     ]
   },
   "TN-DUCLAP": {
@@ -3723,7 +3744,9 @@
       "Cập kênh 79",
       "TTrạm T87A/1 TB Gò Cái Bô",
       "ấp Vĩnh Châu B",
-      "Trạm T51/2 HSX Hồng Phúc"
+      "Trạm T51/2 HSX Hồng Phúc",
+      "Khu vực Đường tỉnh 837B: từ cầu Gò Thuyền đến cầu Quân khu 7",
+      "ấp Gò Cái Bô"
     ]
   },
   "TN-DONGTHANH": {
@@ -3852,7 +3875,10 @@
       "Khu vực gần Trường THCS Tân Tập",
       "Khu vực từ Cây xăng đối diện Khu tái định cư Tân Tập đến Cổng ấp Văn Hóa Tân Đông-ĐT.830",
       "thuộc ấp Tân Đông",
-      "Khu vực từ Cổng ấp Văn Hóa Tân Đông-ĐT.830 đến đường Đê Gò Cà"
+      "Khu vực từ Cổng ấp Văn Hóa Tân Đông-ĐT.830 đến đường Đê Gò Cà",
+      "Khu vực phía sau Đình Tân Quang",
+      "thuộc ấp Tân Quang 1",
+      "Khu vực trên đường ĐT.826C ( đoạn gần Chùa Núi)"
     ]
   },
   "TN-TUYENTHANH": {
@@ -4017,7 +4043,8 @@
       "Khu vực từ Cầu Kênh Maren đến Cầu Cả Sáu",
       "cặp Đườnh tỉnh 817: ấp Cả Sáu",
       "Khu vực từ Cầu Cả Sáu đến CDC Thạnh Phước",
-      "Khu vực Kênh 19/5"
+      "Khu vực Kênh 19/5",
+      "Khu vực Rạch Ông Bính: ấp Đông Thuận"
     ]
   },
   "TN-NHONNINH": {
@@ -4060,7 +4087,8 @@
       "Kinh Tè nối dài",
       "Kinh Đứng",
       "Kinh Bằng Lăng từ Cầu N2 đến Cầu Hai Hạt - Ấp Tân Ninh",
-      "Đường Kinh Bùi Mới"
+      "Đường Kinh Bùi Mới",
+      "Đường Kinh Bùi Đứng -  Ấp Tân Thành"
     ]
   },
   "TN-NHONHOALAP": {
@@ -4437,7 +4465,9 @@
       "Ấp Trạch Định",
       "ĐT 826 Ấp Chợ Mỹ",
       "ĐT 830 Ấp Vạn Phước",
-      "- ĐT 830 đoạn từ Cầu Bà Tượng đến Ngã 3 Năm Ảnh"
+      "- ĐT 830 đoạn từ Cầu Bà Tượng đến Ngã 3 Năm Ảnh",
+      "- CCN Thiên Lộc Thành",
+      "Thép Tây Nam ấp Ông Mộc"
     ],
     "loai_don_vi": "Xã"
   },
@@ -4588,7 +4618,9 @@
       "Đường tỉnh 822 từ Ao Sen đến Nghĩa trang Ái Huê",
       "ấp Hoà Bình 1",
       "Đường tỉnh 822 từ Nghĩa trang Ái Huê đến đường Hồ Chí Minhấp Hoà Bình 1",
-      "Một phần"
+      "Một phần",
+      "Đường dọc Hồ Chí Minh từ quán cơm Bé Năm đến vật liệu xây dựng Khành An",
+      "Ấp Hòa Bình 1"
     ],
     "loai_don_vi": "Xã"
   },
@@ -4657,7 +4689,8 @@
     "ten_huyen": "Thạnh Hóa",
     "ma_dien_luc": "PB0611",
     "khu_pho": [
-      "Đường liên"
+      "Đường liên",
+      "Khu vực Khu dân cư Thạnh An"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5397,7 +5430,8 @@
     "ten_huyen": "Bến Lức",
     "ma_dien_luc": "PB0606",
     "khu_pho": [
-      "ấp Phước Vân"
+      "ấp Phước Vân",
+      "Ấp 1 Phước Vân"
     ],
     "loai_don_vi": "Xã"
   },
