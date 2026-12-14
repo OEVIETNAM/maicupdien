@@ -797,7 +797,8 @@
       "Khu phố Trường Trường Xuân",
       "Khu phố Trường Xuân",
       "Khu phố Long Tân",
-      "Khu phố Trường Giang"
+      "Khu phố Trường Giang",
+      "Khu phố Trường Thiện"
     ],
     "loai_don_vi": "Phường"
   },
@@ -1611,7 +1612,11 @@
       "Khu vực gần Đình Phú Thành ( đường Lộ Đình )",
       "Khu vực gần Đình Phú Ân trên đường Trần Thị Tám",
       "Khu vực đoạn giữa đường Lộ Đình",
-      "Khu vực trên đường ĐT.835B ( đoạn từ đầu đường Bảy Thợ đến đầu đường Chín Cống )"
+      "Khu vực trên đường ĐT.835B ( đoạn từ đầu đường Bảy Thợ đến đầu đường Chín Cống )",
+      "Khu vực trên đường ĐT.826 ( đoạn từ Cửa hàng Điện-Nước Út Triết đến Cửa hàng xăng dầu Comeco số 38)",
+      "Khu vực trên đường 835B ( gần Thiện viện Bữu Minh )",
+      "Khu vực trên đường ĐT.835B ( đoạn từ Trại hòm Phước Thiện đến Nhà văn hóa ấp Phước Lý)",
+      "Khu vực trên đường ĐT.835B ( đoạn từ Trường mẫu giáo Phước Lý đến Cửa hàng VLXD Sáu Dũng)"
     ]
   },
   "TN-CANGIUOC": {
@@ -1877,7 +1882,11 @@
       "Khu vực từ Cầu Giuộc Mới đến Phòng khám đa khoa 115 ( Tuyến Tránh QL.50)",
       "Khu vực từ Phòng khám đa khoa 115 đến đầu đường số 10 KTĐC Long Phú ( Tuyến Tránh QL.50)",
       "Khu vực từ đầu đường số 10 KTĐC Long Phú đến nhà Thờ Tân Kim ( Tuyến Tránh QL.50)",
-      "Khu vực từ nhà Thờ Tân Kim đến Vòng xoay Tân Kim ( Tuyến Tránh QL.50)"
+      "Khu vực từ nhà Thờ Tân Kim đến Vòng xoay Tân Kim ( Tuyến Tránh QL.50)",
+      "Khu vực ngã 3 Tám Chẽo_ trên đường QL50",
+      "thuộc ấp Kim Định",
+      "Khu vực trên đường Nguyễn An Ninh ( từ Nhà văn hóa Ấp 3 đến Cổng số 1 Bệnh Viện Đa Khoa Cần Giuộc)",
+      "thuộc ấp 3"
     ]
   },
   "TN-MYLOC": {
@@ -2702,7 +2711,8 @@
       "ĐT 826 từ Ngã 4 Chợ Kiến đến Công Viên Long Hòa cũ",
       "ĐT 826",
       "835 từ  Ngã 4 Xoài Đôi hướng về Cống Long Hòa 300m bên tay trái",
-      "Ấp Phước Hưng"
+      "Ấp Phước Hưng",
+      "Ấp Long Khê"
     ]
   },
   "TN-LONGCANG": {
@@ -3081,7 +3091,8 @@
       "Quốc lộ 62 - ấp Thuỷ Tây",
       "Khu vực Đường Lê Duẩn: ấp Tuyên Nhơn",
       "Khu vực Đường Nguyễn Bình: ấp Bún Bà Của",
-      "Khu vực Ngã 4 Bệnh Viện đến cống Trung Tâm cặp QL N 2: ấp Thuỷ Đông"
+      "Khu vực Ngã 4 Bệnh Viện đến cống Trung Tâm cặp QL N 2: ấp Thuỷ Đông",
+      "Khu vực CDC Thuận Nghĩa Hoà: ấp Thuận Nghĩa Hoà"
     ]
   },
   "TN-TUYENBINH": {
@@ -3347,7 +3358,8 @@
       "Trạm T12/1 HTX Hoàng Phương",
       "Trạm T03/1 Công An Huyện",
       "TTrạm T04/1 MB Tol - Sắt Hà Nam Định",
-      "Trạm T09/1 Lò Rượu Hai Day"
+      "Trạm T09/1 Lò Rượu Hai Day",
+      "- Khu vực cặp đường Rượng Lưới – Đường Xe: Đoạn từ  khu vực bến đò Cả Môn (cũ) đến đoạn Cống hở Rạch Cả Góc. Ấp Vĩnh Thạnh"
     ]
   },
   "TN-VINHCHAU": {
@@ -3465,7 +3477,13 @@
       "Đường 30/4 (đoạn vành đai từ Cầu Tầm Vu 2 đến Cầu Tầm Vu 3) ấp Bình Lục",
       "Hộ Cơ sở Thu mua thanh long Tài Huy",
       "Đường đan(đoạn đầu kênh Bảy Na đến đê bao sông Vàm Cỏ Tây) ấp Phước Tân Hưng",
-      "Đường Nguyễn Thông (từ Ngã Ba Hiệp Thạnh đến Trường Mẫu Giáo Minh Hằng)"
+      "Đường Nguyễn Thông (từ Ngã Ba Hiệp Thạnh đến Trường Mẫu Giáo Minh Hằng)",
+      "Các hộ thắp sáng thanh long Đinh Thanh Lịch",
+      "Cù Khắc Oanh",
+      "Cù Khắc Tuân",
+      "Nguyễn Thị Xuân Vy",
+      "Cù Khắc Thanh Phương",
+      "Cù Khắc Búp"
     ]
   },
   "TN-THUANMY": {
@@ -3576,7 +3594,10 @@
       "Đường An Thạnh (khu vực sau Chợ Hòa Phú)",
       "Đường An Thạnh (khu vực gần Cầu Phú Trung)",
       "Đường đan",
-      "Đường Lộ Dừa (khu vực đầu kênh Bảy Thước)"
+      "Đường Lộ Dừa (khu vực đầu kênh Bảy Thước)",
+      "Đường TL 827B (khu vực giáp các tuyến đường An Thạnh",
+      "Bình Cang",
+      "Nhà Bia tưởng niệm Liệt Sĩ)"
     ]
   },
   "TN-DUCLAP": {
@@ -3914,7 +3935,15 @@
       "Khu vực từ đầu đường Nguyễn Thị Nga vào 700 mét",
       "Khu vực từ đầu đường Rạch Chim vào 300 mét",
       "Khu vực gần cuối đường Đê Bao Tân Đại",
-      "Khu vực trên đường Rạch Chim ( gần Miếu Bà Ngũ Hành)"
+      "Khu vực trên đường Rạch Chim ( gần Miếu Bà Ngũ Hành)",
+      "Khu vực gần Cầu Rạch Vộp",
+      "Khu vực gần Trường cấp 3 Đông Thạnh_ĐT.830",
+      "Khu vực gần Chùa Giác Nguyên",
+      "Khu vực gần Cây Xăng Vạn Ý_ĐT.830",
+      "Khu vực từ Cầu Bảy Đảnh vào Chùa Lá",
+      "Khu vực gần khu đô thị Tân Tập",
+      "Khu vực trên đường Phạm Văn Tài ( đoạn từ  trạm Y Tế đến bến phà Vĩnh Đông)",
+      "thuộc ấp Thạnh Trung"
     ]
   },
   "TN-TUYENTHANH": {
@@ -4080,7 +4109,9 @@
       "cặp Đườnh tỉnh 817: ấp Cả Sáu",
       "Khu vực từ Cầu Cả Sáu đến CDC Thạnh Phước",
       "Khu vực Kênh 19/5",
-      "Khu vực Rạch Ông Bính: ấp Đông Thuận"
+      "Khu vực Rạch Ông Bính: ấp Đông Thuận",
+      "Khu vực cặp Kênh Trà Cú: ấp Đông Thuận",
+      "Khu vực từ Cống Cả Các đến cầu Trà Cú cặp QL N2: ấp Đông Thuận"
     ]
   },
   "TN-NHONNINH": {
@@ -4277,7 +4308,8 @@
       "Đường đan (khu vực Cầu 5 Lập đến Đài Nước)",
       "ấp Sông Tân",
       "Đường Kênh Chiến lược",
-      "Đường Kênh Chiến lược (khu vực Gò Mốc)"
+      "Đường Kênh Chiến lược (khu vực Gò Mốc)",
+      "khu vực Rạch Co Co đến giáp đường Dương Thị Hoa"
     ]
   },
   "TN-NINHTHANH-2": {
@@ -4449,7 +4481,8 @@
       "ẤP 5",
       "Đường TL 834D",
       "Âp 7",
-      "Dọc theo đường Quốc Lộ 62"
+      "Dọc theo đường Quốc Lộ 62",
+      "Ấp 4"
     ],
     "loai_don_vi": "Xã"
   },
@@ -4985,7 +5018,8 @@
       "1 phần",
       "TT văn hóa",
       "Ấp Bùng Binh",
-      "Ấp Xuân Khánh"
+      "Ấp Xuân Khánh",
+      "1 phần ấp bùng binh"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5240,7 +5274,9 @@
       "Khu vực trường Học Mỹ Bình đến Ấp Dinh",
       "Ban quản lý khu di Tích Bình Thành",
       "Đường tỉnh 839 từ quán Bia và Nước Ngọt  Toàn đến  đường biên Giới",
-      "ấp Mướp Xanh"
+      "ấp Mướp Xanh",
+      "Đường dọc Kênh Gãy từ Ngã 5 Bình Thành đến  kênh Trung Ương",
+      "ấp Bình Hòa Hưng"
     ],
     "loai_don_vi": "Xã"
   },
@@ -6086,6 +6122,33 @@
     "ma_dien_luc": "PB0607",
     "khu_pho": [
       "Hợp tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-PHUOCVINHDONG500MET": {
+    "ten_phuong": "Phước Vĩnh Đông 500 mét",
+    "ten_huyen": "Cần Giuộc",
+    "ma_dien_luc": "PB0604",
+    "khu_pho": [
+      "Khu vực trên đường Phạm Văn Tài cách trạm Y Tế"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-PHUOCVINHDONG": {
+    "ten_phuong": "Phước Vĩnh Đông",
+    "ten_huyen": "Cần Giuộc",
+    "ma_dien_luc": "PB0604",
+    "khu_pho": [
+      "Khu vực trên đường Phạm Văn Tài ngay trạm Y Tế"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-VINHTHANHCU": {
+    "ten_phuong": "Vĩnh Thạnh cũ",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "- Khu vực Cụm dân cư"
     ],
     "loai_don_vi": "Xã"
   }
