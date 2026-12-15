@@ -536,7 +536,8 @@
       "Tổ 3 ấp Bình Long",
       "Ấp Bình Lương",
       "Ấp Tam Hạp",
-      "Ấp An Điền"
+      "Ấp An Điền",
+      "ấp Thanh Bình"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1186,7 +1187,8 @@
       "BỘ CHỈ HUY QUÂN SỰ TỈNH TÂY NINH - 175 Quốc lộ 62",
       "THUẾ TỈNH TÂY NINH ( THUẾ CƠ SỞ 1 TỈNH TÂY NINH ) - 25 Nguyễn An Ninh",
       "Khu vực dọc QL 62",
-      "Kp Tân Xuân 1"
+      "Kp Tân Xuân 1",
+      "Võ Ngọc Quận"
     ]
   },
   "TN-MYTHANH": {
@@ -1351,7 +1353,9 @@
       "Toàn bộ Giếng G7",
       "Toàn bộ Giếng G8",
       "Toàn bộ Giếng G9",
-      "Một phần"
+      "Một phần",
+      "toàn bộ ấp Thủ Khoa Thừa 2",
+      "Ấp Thủ Khoa Thừa 4 (khu vực từ Cầu Bà Báng 2)"
     ]
   },
   "TN-TANLONG": {
@@ -1616,7 +1620,8 @@
       "Khu vực trên đường ĐT.826 ( đoạn từ Cửa hàng Điện-Nước Út Triết đến Cửa hàng xăng dầu Comeco số 38)",
       "Khu vực trên đường 835B ( gần Thiện viện Bữu Minh )",
       "Khu vực trên đường ĐT.835B ( đoạn từ Trại hòm Phước Thiện đến Nhà văn hóa ấp Phước Lý)",
-      "Khu vực trên đường ĐT.835B ( đoạn từ Trường mẫu giáo Phước Lý đến Cửa hàng VLXD Sáu Dũng)"
+      "Khu vực trên đường ĐT.835B ( đoạn từ Trường mẫu giáo Phước Lý đến Cửa hàng VLXD Sáu Dũng)",
+      "Khu vực trên đường Bờ Chùa ( gần Chùa Long Quang Cổ Tự )"
     ]
   },
   "TN-CANGIUOC": {
@@ -3037,7 +3042,9 @@
       "Ấp Lộc Thuận",
       "Đường tỉnh 825 từ Chùa Phước Lộc đến khu vực Chùa Thiên Phước một phần khu vực ấp Lộc Bình",
       "Đường An Hưng từ Miếu tiên sư nhà Vuông Ấp An Hưng",
-      "vô xóm hầm đất"
+      "vô xóm hầm đất",
+      "Đường tỉnh 821 Từ trường THCS Lộc Giang đến dịch vụ mấu ăn Hoàn Kim",
+      "Đường Ông Huấn từ nhạc Song Nhật My đến nhà trọ Tí Hon"
     ]
   },
   "TN-BINHTHANH": {
@@ -3300,7 +3307,23 @@
       "Trạm T21/2T TB Số 21 - Kinh T9",
       "Trạm T9/2 TB Trương Hoàng Đệ",
       "Trạm T34/1 TB Số 31",
-      "Trạm T7A Cơ sở Nguyễn Văn Dũng"
+      "Trạm T7A Cơ sở Nguyễn Văn Dũng",
+      "Trạm T10/1 XX Nguyễn Văn Bằng",
+      "Trạm T09/1 TB THT Phan Văn Chúc",
+      "Trạm T25/1 TB Số 35",
+      "Trạm T63A/1 TB Cái Bát Tre 1",
+      "Trạm T25/1/1 TB Số 35 Nối dài",
+      "Trạm T67A/1 TB THT ấp Tre 1",
+      "Trạm T18/1 TB Số 32i",
+      "Trạm T68A/1 TB THT Cái Bát",
+      "Trạm T21/1 TB Số 30i",
+      "Trạm T68A/2 HSX Bùi Văn Đèo",
+      "Trạm T43/2 HSX Từ Đức Hùngi",
+      "Trạm T68A/3 HSX Trương Thị Sang",
+      "Trạm T53A/1 TB Số 36i",
+      "Trạm T94/1 TB Đồng Tháp I",
+      "Trạm T53/2 TB Số 17",
+      "Trạm T108/1 NC Bùi Văn Cương"
     ]
   },
   "TN-TANHUNG": {
@@ -3859,7 +3882,9 @@
       "Đường Ấp 1 Mỹ Thạnh Đông Khu vực nhà 6 Nựng",
       "khu vực nhà Ông Tần",
       "Đường vô Xóm Điều từ nhà Ông Toàn đến trạm cấp Nước xóm Điều Ấp Voi",
-      "Đường Kênh Rạch Gốc từ  Cầu lò Voi đến Dịch vụ vận tải Tấn Phát Đạt"
+      "Đường Kênh Rạch Gốc từ  Cầu lò Voi đến Dịch vụ vận tải Tấn Phát Đạt",
+      "Đường tỉnh 839 từ hẻm cập Điện lực đến gần nhà trọ 177",
+      "đến đường kênh Rạch gốc nhà Ông Tạ"
     ]
   },
   "TN-TANTAP": {
@@ -3943,7 +3968,11 @@
       "Khu vực từ Cầu Bảy Đảnh vào Chùa Lá",
       "Khu vực gần khu đô thị Tân Tập",
       "Khu vực trên đường Phạm Văn Tài ( đoạn từ  trạm Y Tế đến bến phà Vĩnh Đông)",
-      "thuộc ấp Thạnh Trung"
+      "thuộc ấp Thạnh Trung",
+      "Khu vực gần cuối đường Xóm Tiệm",
+      "thuộc ấp Đông Bình",
+      "Khu vực trên đường Xóm Tiệm ( gần Cầu Đồng Tâm)",
+      "Khu vực trên đường Đê Vĩnh Tân ( gần Thánh Thất Phước Vĩnh Đông)"
     ]
   },
   "TN-TUYENTHANH": {
@@ -3976,7 +4005,8 @@
       "Hộ Nguyễn Văn Biển",
       "Hộ UBND",
       "Ấp Bàu Chứa",
-      "Ấp Bàu Chưa"
+      "Ấp Bàu Chưa",
+      "ấp Thạnh Cần"
     ]
   },
   "TN-CANDUOC": {
@@ -4230,7 +4260,8 @@
       "Đường Kinh Lô 300 - Ấp Hậu Thạnh Tây",
       "Đường Kinh Trấp Mắt Cật - Ấp Giồng Dung",
       "Cụm dân cư Hậu Thạnh Tây - Ấp Hậu Thạnh Tây",
-      "Đường Kinh Quận từ Cầu Kinh Quận đến Kinh Kháng Chiến - Ấp Bắc Hòa"
+      "Đường Kinh Quận từ Cầu Kinh Quận đến Kinh Kháng Chiến - Ấp Bắc Hòa",
+      "Đường Kinh Quận từ Nhà Thờ Bắc Hòa đến Kinh Kháng Chiến - Ấp Bắc Hòa"
     ]
   },
   "TN-ANLUCLONG": {
@@ -4546,7 +4577,9 @@
       "ĐT 830 Ấp Vạn Phước",
       "- ĐT 830 đoạn từ Cầu Bà Tượng đến Ngã 3 Năm Ảnh",
       "- CCN Thiên Lộc Thành",
-      "Thép Tây Nam ấp Ông Mộc"
+      "Thép Tây Nam ấp Ông Mộc",
+      "HL17",
+      "ấp Xóm Trường"
     ],
     "loai_don_vi": "Xã"
   },
@@ -4620,7 +4653,9 @@
       "Kinh Quy và Trại giam Thạnh Hòa",
       "thuộc ấp Kiến Bình",
       "Toàn bộ",
-      "Bờ Bắc Dương Văn Dương - Ấp Cá Tôm"
+      "Bờ Bắc Dương Văn Dương - Ấp Cá Tôm",
+      "Dọc QL62",
+      "và Bờ Bắc Kinh Dương Văn Dương - Ấp Tân Thạnh"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5120,7 +5155,8 @@
     "ten_huyen": "Kiến Tường",
     "ma_dien_luc": "PB0605",
     "khu_pho": [
-      "Đường tỉnh 819 từ Cầu 79 ấp Tân Lập 4"
+      "Đường tỉnh 819 từ Cầu 79 ấp Tân Lập 4",
+      "- Đường tỉnh 819 từ Cầu 79 ấp Tân Lập 4"
     ],
     "loai_don_vi": "Xã"
   },
@@ -5840,7 +5876,8 @@
     "ten_huyen": "Tầm Vu",
     "ma_dien_luc": "PB0614",
     "khu_pho": [
-      "Đường Trần Văn Giàu (đoạn từ Chợ Cầu Đồn đến Ủy ban"
+      "Đường Trần Văn Giàu (đoạn từ Chợ Cầu Đồn đến Ủy ban",
+      "Đường Trần Văn Giàu (từ Chợ Cầu Đồn đến UBND"
     ],
     "loai_don_vi": "Xã"
   },
@@ -6149,6 +6186,44 @@
     "ma_dien_luc": "PB0613",
     "khu_pho": [
       "- Khu vực Cụm dân cư"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-BINHCHANH": {
+    "ten_phuong": "“Bình Chánh”)",
+    "ten_huyen": "Cần Giuộc",
+    "ma_dien_luc": "PB0604",
+    "khu_pho": [
+      "Khu vực trên đường Long Phú ( đoạn từ Ngã tư Tuyến Tránh QL50-Long Phú đến đường Liên"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-HAUTHANH-2": {
+    "ten_phuong": "Hậu Thạnh",
+    "ten_huyen": "Kiến Tường",
+    "ma_dien_luc": "PB0605",
+    "khu_pho": [
+      "Lộ Bắc Hòa",
+      "ấp Bắc Hòa"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-BAYTHUOCAP1": {
+    "ten_phuong": "Bảy thuộc ấp 1",
+    "ten_huyen": "Cần Đước",
+    "ma_dien_luc": "PB0607",
+    "khu_pho": [
+      "HL 21 đoạn từ Cầu 30/4 đến Bến Đò"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-ANLUCLONGDENCAUSAT": {
+    "ten_phuong": "An Lục Long đến Cầu Sắt)",
+    "ten_huyen": "Tầm Vu",
+    "ma_dien_luc": "PB0614",
+    "khu_pho": [
+      "Đường Trần Văn Giàu (từ Vòng Xoay Ngã Ba Huyện đến Chợ Cầu Đồn)",
+      "đường Chiến Lược (từ Công an"
     ],
     "loai_don_vi": "Xã"
   }
