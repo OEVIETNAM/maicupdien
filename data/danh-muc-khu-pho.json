@@ -1628,7 +1628,11 @@
       "Khu vực trên đường ĐT.835B ( đoạn từ Trại hòm Phước Thiện đến Nhà văn hóa ấp Phước Lý)",
       "Khu vực trên đường ĐT.835B ( đoạn từ Trường mẫu giáo Phước Lý đến Cửa hàng VLXD Sáu Dũng)",
       "Khu vực trên đường Bờ Chùa ( gần Chùa Long Quang Cổ Tự )",
-      "Khu vực trên đường ĐT.830 ( đoạn gần trạm 110kV Tân Tập )"
+      "Khu vực trên đường ĐT.830 ( đoạn gần trạm 110kV Tân Tập )",
+      "Khu vực trên đường Cầu Kênh Hai Dành",
+      "Khu vực trên đường ĐT.14",
+      "Khu vực trên đường Nguyễn Văn Thậm ( Năm Hoàng)",
+      "Khu vực Điền Dơi ( Cầu Long Thượng)"
     ]
   },
   "TN-CANGIUOC": {
@@ -2164,7 +2168,11 @@
       "Đường 817 đoạn Gần Bến đò 6 Dòn",
       "ấp Bình Bình Đông",
       "Đường 817 đoạn Cầu Đường Bàng",
-      "Đường 817 đoạn Bến đò 6 Dòn"
+      "Đường 817 đoạn Bến đò 6 Dòn",
+      "Đường Kinh 61",
+      "Ấp Bình Thanh",
+      "Đường Kinh Cả Dứa",
+      "đoạn gần CDCVL UB Bình Thạnh ( cũ) Ấp Bình Thanh"
     ]
   },
   "TN-KIENTUONG": {
@@ -2393,7 +2401,9 @@
       "Đường ĐT 830D Ấp Thanh Tân",
       "KDC Nam Long Ấp 4 An Thạnh",
       "KDC Phú An Thạnh 1",
-      "1 phân đường Lê Văn Vinh"
+      "1 phân đường Lê Văn Vinh",
+      "Đường Trần Thế Sinh: ấp Bến Lức 10",
+      "Cơ Sở Giết Mổ Đại Nam"
     ]
   },
   "TN-LUONGHOA": {
@@ -2432,7 +2442,8 @@
       "Đường ĐT 830C từ Ngã 5 Tân Bửu đến Cống Ông Cốm Ấp 2",
       "Ấp 10 Lương Hòa",
       "Đường Ấp 10 Lương Hòa Ấp 10",
-      "Sửa chữa ô tô Trần Văn Khích"
+      "Sửa chữa ô tô Trần Văn Khích",
+      "Cơ Sở Gia Công Hữu Truyền"
     ]
   },
   "TN-MYYEN": {
@@ -2792,7 +2803,9 @@
       "ấp Rạch Chanh",
       "- ĐT 835 đoạn từ Cống Long Hòa đến Cầu Long Khê và ĐT 835D đoạn từ Cống Long Hòa đến Ngã 4 Phước Vân thuộc ấp An Thuận ( ấp 12",
       "Toàn bộ CCN Kiến Thành",
-      "ấp Long Cag"
+      "ấp Long Cag",
+      "Ấp Long Thới",
+      "Khu dân cư Ấp 3 Long Cang"
     ]
   },
   "TN-TANTRU": {
@@ -3077,7 +3090,8 @@
       "Khu vực ấp Bình Hoà Hưng",
       "Khu vực cặp Kênh T5: ấp Bình Hoà Hưng",
       "Khu vực cặp Kênh Bình Phước: ấp Tân Hiệp",
-      "Khu vực cặp Kênh 61: ấp Thuận Hiệp"
+      "Khu vực cặp Kênh 61: ấp Thuận Hiệp",
+      "Khu vực cặp Kênh Trung Tâm: ấp Tân Hiệp"
     ]
   },
   "TN-THANHHOA": {
@@ -3408,7 +3422,12 @@
       "Trạm T03/1 Công An Huyện",
       "TTrạm T04/1 MB Tol - Sắt Hà Nam Định",
       "Trạm T09/1 Lò Rượu Hai Day",
-      "- Khu vực cặp đường Rượng Lưới – Đường Xe: Đoạn từ  khu vực bến đò Cả Môn (cũ) đến đoạn Cống hở Rạch Cả Góc. Ấp Vĩnh Thạnh"
+      "- Khu vực cặp đường Rượng Lưới – Đường Xe: Đoạn từ  khu vực bến đò Cả Môn (cũ) đến đoạn Cống hở Rạch Cả Góc. Ấp Vĩnh Thạnh",
+      "Khu vực cặp bờ Bắc Ngọn Cả Sách",
+      "Khu vực cặp Ngọn Cả Sách: Đoạn từ Cầu Ngọn Cả Sách đến cuối kênh hướng về Ấp Vĩnh Đại.ấp Vĩnh Lợi",
+      "Khu vực cặp kênh Cả Môn (phía lộ đá xanh): Đoạn từ nhà chú Năm Tâm đến nhà Chú Bé Tám.ấp Vĩnh Thạnh",
+      "Khu vực cặp Sông Vàm Cỏ Tây: Đoạn từ bến đò Ngã Năm cũ (nhà chú 2 Đại) đến cầu kênh 504",
+      "cặp kênh 504 Nối Dài"
     ]
   },
   "TN-VINHCHAU": {
@@ -3544,7 +3563,12 @@
       "Thắp sáng thanh long Đỗ Văn Truyền",
       "ấp Bình Trị 2",
       "Thắp sáng thanh long Lê Văn Thắng",
-      "ấp Phú Xuân 1"
+      "ấp Phú Xuân 1",
+      "Thắp sáng thanh long Trần Thanh Tâm",
+      "Đường TL 827A",
+      "Cầu Vuông_ Tham Nhiên",
+      "Thắp sáng thanh long Trương Minh Dũng",
+      "ấp Hội Xuân"
     ]
   },
   "TN-THUANMY": {
@@ -3609,7 +3633,10 @@
       "Đường TL 827A",
       "khu vực từ đầu đường Chùa Trung Thuận đến đầu đường Ao Sen",
       "(khu vực từ Cánh Đồng 12 đến kênh 30/4) ấp Bình Thạnh",
-      "Đường TL 827A (khu vực cầu Phú Cung)"
+      "Đường TL 827A (khu vực cầu Phú Cung)",
+      "Sấy lúa Võ Thanh Sơn",
+      "Thắp sáng thanh long Nguyễn Quang Tạo",
+      "Thắp sáng thanh long Trần Văn Phúc"
     ]
   },
   "TN-VINHCONG": {
@@ -3850,7 +3877,12 @@
       "ấp Vĩnh Châu B",
       "Trạm T51/2 HSX Hồng Phúc",
       "Khu vực Đường tỉnh 837B: từ cầu Gò Thuyền đến cầu Quân khu 7",
-      "ấp Gò Cái Bô"
+      "ấp Gò Cái Bô",
+      "Trạm T20A/2 HSX Trần Minh Đực",
+      "Trạm T21/3/1 TB Nguyễn Văn Quý",
+      "Trạm T29/1 HSX Hồ Văn Chính",
+      "Trạm T13/1 TB Kênh T5 - TH",
+      "Trạm T102/1 Nuôi cá Dương Minh Tây"
     ]
   },
   "TN-DONGTHANH": {
@@ -3923,7 +3955,10 @@
       "Đường vô Xóm Điều từ nhà Ông Toàn đến trạm cấp Nước xóm Điều Ấp Voi",
       "Đường Kênh Rạch Gốc từ  Cầu lò Voi đến Dịch vụ vận tải Tấn Phát Đạt",
       "Đường tỉnh 839 từ hẻm cập Điện lực đến gần nhà trọ 177",
-      "đến đường kênh Rạch gốc nhà Ông Tạ"
+      "đến đường kênh Rạch gốc nhà Ông Tạ",
+      "Đường hẻm chợ Cá Rạch Gốc đến quán Văn Hường",
+      "và trại cưa Đức Hiền",
+      "Đường đá từ quán tạp hóa Ông Mười Lợi đến quán Ông Dĩ ( ấp 3 Mỹ Thạnh Đông Củ)  ấp Mỹ Hưng"
     ]
   },
   "TN-TANTAP": {
@@ -4379,7 +4414,19 @@
       "ấp Sông Tân",
       "Đường Kênh Chiến lược",
       "Đường Kênh Chiến lược (khu vực Gò Mốc)",
-      "khu vực Rạch Co Co đến giáp đường Dương Thị Hoa"
+      "khu vực Rạch Co Co đến giáp đường Dương Thị Hoa",
+      "Đường Cầu Vuông_ Tham Nhiên (đoạn từ Cầu Vuông đến Cầu Thanh Niên",
+      "đầu đường Kênh Bảy Hạp ấp Lộ Đá",
+      "Thắp sáng thanh long Võ Thị Tiếp",
+      "Thắp sáng thanh long Nguyễn Văn Thuỷ",
+      "Thắp sáng thanh long Võ Minh Hùng",
+      "Đường Kênh T1 (khu vực Gò Keo)",
+      "Thắp sáng thanh long Ông Rớt",
+      "Thắp sáng thanh long Lê Tường Xinh",
+      "Đường Cầu Đúc (khu vực từ Cầu Hồi Xuân đến Sân bóng chuyền Cầu Đúc)",
+      "Thắp sáng thanh long Cao Văn Đạo",
+      "Thắp sáng thanh long Đoàn Bảo An",
+      "Đường Kênh Chiến Đấu (khu vực Ngã tư Cống 5 Râu)"
     ]
   },
   "TN-NINHTHANH-2": {
@@ -5096,7 +5143,8 @@
       "TT văn hóa",
       "Ấp Bùng Binh",
       "Ấp Xuân Khánh",
-      "1 phần ấp bùng binh"
+      "1 phần ấp bùng binh",
+      "Ấp Bình Thủy"
     ],
     "loai_don_vi": "Xã"
   },
@@ -6284,6 +6332,26 @@
     "ma_dien_luc": "PB0609",
     "khu_pho": [
       "Áp Bình Lợi"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-LUONGHOADUONGTANLONGDOANTUNGA3RACHRITDENRANHTPHCM": {
+    "ten_phuong": "Lương Hòa đường Tân Long đoạn từ Ngã 3 Rạch Rít đến ranh TP HCM",
+    "ten_huyen": "Bến Lức",
+    "ma_dien_luc": "PB0606",
+    "khu_pho": [
+      "Ấp 5"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-HUNGDIEN-2": {
+    "ten_phuong": "Hưng Đièn",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "Trạm T2/2/1 TB Nguyễn Văn Dũng",
+      "ấp Ngã Tư",
+      "Trạm T16/1 HSX Trần Trung Tố"
     ],
     "loai_don_vi": "Xã"
   }
