@@ -721,7 +721,8 @@
       "Ấp Gò Cát",
       "Ấp Đồng Dài",
       "Một phần",
-      "Ấp Thạnh Hòa"
+      "Ấp Thạnh Hòa",
+      "ấp Thạnh Phú"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1488,7 +1489,8 @@
       "âp 3B",
       "KDC Tân Đức",
       "KDC Tân Đức ấp Bình Tiền 1",
-      "Ấp 1A"
+      "Ấp 1A",
+      "1 phần Khu vực 2"
     ]
   },
   "TN-HAUNGHIA": {
@@ -2526,7 +2528,9 @@
       "ấp 7B",
       "Đường tỉnh 835 từ cầu Long Khê  đến Ngã Ba Phước Lợi  - Ấp Phước Lợi",
       "Đường ĐT 830D Ấp 5",
-      "Đường QL1A và  ĐT 830D Ấp 1"
+      "Đường QL1A và  ĐT 830D Ấp 1",
+      "1 phần KDC Gò Đen",
+      "1 phần Ấp 4 Phước Lợi"
     ]
   },
   "TN-THANHLOI": {
@@ -6355,6 +6359,17 @@
       "Trạm T2/2/1 TB Nguyễn Văn Dũng",
       "ấp Ngã Tư",
       "Trạm T16/1 HSX Trần Trung Tố"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-TANLAP-3": {
+    "ten_phuong": "Tấn Lập",
+    "ten_huyen": "Tân Biên",
+    "ma_dien_luc": "PB0507",
+    "khu_pho": [
+      "ấp Thạnh Phước",
+      "ấp Suối Mây",
+      "ấp Bàu Rã"
     ],
     "loai_don_vi": "Xã"
   }
