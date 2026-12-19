@@ -566,7 +566,8 @@
       "Ấp tổ 24)",
       "Ấp Xóm Ruộng (trừ tổ 23",
       "Ấp An Lộc",
-      "Ấp Bình Lợi (trừ tổ 5)"
+      "Ấp Bình Lợi (trừ tổ 5)",
+      "Trạm y tế"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1195,7 +1196,8 @@
       "THUẾ TỈNH TÂY NINH ( THUẾ CƠ SỞ 1 TỈNH TÂY NINH ) - 25 Nguyễn An Ninh",
       "Khu vực dọc QL 62",
       "Kp Tân Xuân 1",
-      "Võ Ngọc Quận"
+      "Võ Ngọc Quận",
+      "KDC Trung tâm"
     ]
   },
   "TN-MYTHANH": {
@@ -1634,7 +1636,8 @@
       "Khu vực trên đường Cầu Kênh Hai Dành",
       "Khu vực trên đường ĐT.14",
       "Khu vực trên đường Nguyễn Văn Thậm ( Năm Hoàng)",
-      "Khu vực Điền Dơi ( Cầu Long Thượng)"
+      "Khu vực Điền Dơi ( Cầu Long Thượng)",
+      "Khu vực trên đường Mỹ Lộc Phước Hậu"
     ]
   },
   "TN-CANGIUOC": {
@@ -2809,7 +2812,8 @@
       "Toàn bộ CCN Kiến Thành",
       "ấp Long Cag",
       "Ấp Long Thới",
-      "Khu dân cư Ấp 3 Long Cang"
+      "Khu dân cư Ấp 3 Long Cang",
+      "Ấp Long Kim"
     ]
   },
   "TN-TANTRU": {
@@ -3228,7 +3232,8 @@
       "1 phần đường 3/2",
       "khu vực Đường Gò Bà Sáu",
       "Kinh KT6",
-      "Khu vực gần đường Nguyễn Thị Hạnh + 30/4"
+      "Khu vực gần đường Nguyễn Thị Hạnh + 30/4",
+      "Đường Vĩnh Hưng - Thái Trị từ Đê Bao Thị Trấn cũ đến Bãi Rác và cặp đường Huỳnh Việt Thanh - ấp Bàu Nâu"
     ]
   },
   "TN-KHANHHUNG": {
@@ -3266,7 +3271,12 @@
       "gần CDC Tà Nu",
       "toàn bộ ấp Gò Châu Mai",
       "đường cặp kinh Hưng Điền",
-      "Khu vực gần UB"
+      "Khu vực gần UB",
+      "Đường Tuần tra biên giới",
+      "gần Chốt Dân Quân Khánh Hưng",
+      "2 bờ sông Long Khốt từ cầu Láng Vạc đến khu vực sông Cái Cỏ - ấp Hưng Điền A",
+      "Cặp Kinh Hưng Điền",
+      "gần Kinh T4 Nối Dài"
     ]
   },
   "TN-HUNGDIEN": {
@@ -3367,7 +3377,8 @@
       "Trạm T48/2 TB Anh Thái 1",
       "Trạm T48/3 TB Anh Thái 2",
       "Trạm T11A/1 Lò mổ bò Nguyễn Hòa",
-      "Trạm T15/1 TB Cây Me"
+      "Trạm T15/1 TB Cây Me",
+      "Khu vực cặp kênh Cái Bát - Hưng Điền B: Đoạn qua cơ sở Xay Xát Dương Văn Tý đến nhà cô Hai Bích. ấp Ngã Tư"
     ]
   },
   "TN-TANHUNG": {
@@ -3431,7 +3442,9 @@
       "Khu vực cặp Ngọn Cả Sách: Đoạn từ Cầu Ngọn Cả Sách đến cuối kênh hướng về Ấp Vĩnh Đại.ấp Vĩnh Lợi",
       "Khu vực cặp kênh Cả Môn (phía lộ đá xanh): Đoạn từ nhà chú Năm Tâm đến nhà Chú Bé Tám.ấp Vĩnh Thạnh",
       "Khu vực cặp Sông Vàm Cỏ Tây: Đoạn từ bến đò Ngã Năm cũ (nhà chú 2 Đại) đến cầu kênh 504",
-      "cặp kênh 504 Nối Dài"
+      "cặp kênh 504 Nối Dài",
+      "Trạm T48A/1 XX Nguyễn Văn Vụ",
+      "Trạm T04/1 TB HTX NN Vĩnh Ngân"
     ]
   },
   "TN-VINHCHAU": {
@@ -3477,7 +3490,21 @@
       "Khu vực cặp bờ Tây kênh 1 tháng 5: Hộ Nguyễn Văn Hòa",
       "Thái Hoài Phương. ấp Vườn Chuối",
       "Khu vực cặp bờ Tây kênh 1 tháng 5: Đoạn từ nhà chú Sáu Ơi đến khu vực gần kênh T2 . ấp Vườn Chuối",
-      "Khu vực cặp kênh Dương Văn Dương: Đoạn từ nhà chú Út Cường đến Cầu Kinh Tây .ấp Vĩnh Bửu"
+      "Khu vực cặp kênh Dương Văn Dương: Đoạn từ nhà chú Út Cường đến Cầu Kinh Tây .ấp Vĩnh Bửu",
+      "Trạm T22A/2 HSX Lưu Văn Kỳ 2",
+      "Trạm T71/3 TB Kênh 20/3 - 7 Thước",
+      "Trạm T13/2 SX Nguyễn Văn Tốc",
+      "Trạm T1/1 HT Thanh Hoài",
+      "Trạm T65/1 hộ Phạm Ngọc Em",
+      "Trạm T268/1 Nguyễn Thanh Sang ấp Vĩnh Đại",
+      "Trạm T70AT/1 TB Vàm Gừa",
+      "TTrạm T04A/1 XX Lê Quí Hưng",
+      "Trạm T08/01 TB Kênh Dương Văn Dương II",
+      "Trạm T06/1 TB Vĩnh Bửu",
+      "Trạm T115T/01 TB Kênh Dương Văn Dương I",
+      "Trạm T29/1 TB Kênh 1/5",
+      "Trạm T51/2 HSX Kim Cương",
+      "Trạm T56/2 TB THT Phạm Hùng"
     ]
   },
   "TN-CHAU": {
@@ -3572,7 +3599,9 @@
       "Đường TL 827A",
       "Cầu Vuông_ Tham Nhiên",
       "Thắp sáng thanh long Trương Minh Dũng",
-      "ấp Hội Xuân"
+      "ấp Hội Xuân",
+      "Cơ sở mua bán thanh long Trần Thị Huệ",
+      "Đường 30/4 (Từ Cầu Bà Trường đến đầu đường Cầu liên xã)"
     ]
   },
   "TN-THUANMY": {
@@ -3640,7 +3669,11 @@
       "Đường TL 827A (khu vực cầu Phú Cung)",
       "Sấy lúa Võ Thanh Sơn",
       "Thắp sáng thanh long Nguyễn Quang Tạo",
-      "Thắp sáng thanh long Trần Văn Phúc"
+      "Thắp sáng thanh long Trần Văn Phúc",
+      "ấp Bình Thạnh 2",
+      "Thắp sáng thanh long Ông Hưởng",
+      "ấp Thanh Hoà",
+      "Đường TL 827A (từ Trường Tiểu học Thanh Phú Long A đến đầu đường La Cua)"
     ]
   },
   "TN-VINHCONG": {
@@ -4433,7 +4466,16 @@
       "Đường Cầu Đúc (khu vực từ Cầu Hồi Xuân đến Sân bóng chuyền Cầu Đúc)",
       "Thắp sáng thanh long Cao Văn Đạo",
       "Thắp sáng thanh long Đoàn Bảo An",
-      "Đường Kênh Chiến Đấu (khu vực Ngã tư Cống 5 Râu)"
+      "Đường Kênh Chiến Đấu (khu vực Ngã tư Cống 5 Râu)",
+      "Đường đan (khu vực Giếng nước Ông Tiết)",
+      "Thắp sáng thanh long Nguyễn Văn Tây",
+      "Thắp sáng thanh long Ông Hậu",
+      "ấp Mỹ Xuân",
+      "Cơ sở Thu mua Thanh long Trang Thuận Phát",
+      "Thắp sáng thanh long Nguyễn Văn Nông",
+      "Thắp sáng thanh long Ông Điểm",
+      "Ông Nhi",
+      "Thắp sáng thanh long Lê Vĩnh Ân"
     ]
   },
   "TN-NINHTHANH-2": {
@@ -6370,6 +6412,24 @@
       "ấp Thạnh Phước",
       "ấp Suối Mây",
       "ấp Bàu Rã"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-CANGIUOCGIAPRANHTP": {
+    "ten_phuong": "Cần Giuộc giáp ranh TP",
+    "ten_huyen": "Cần Giuộc",
+    "ma_dien_luc": "PB0604",
+    "khu_pho": [
+      "Khu vực trên đường QL.50 ( gần cổng chào"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-DUONGXUAN": {
+    "ten_phuong": "Dương Xuân",
+    "ten_huyen": "Tầm Vu",
+    "ma_dien_luc": "PB0614",
+    "khu_pho": [
+      "Hợp tác"
     ],
     "loai_don_vi": "Xã"
   }
