@@ -415,7 +415,8 @@
       "Ấp Tân Hòa",
       "Ấp Tân Quý",
       "Ấp Tân Tây",
-      "Ấp Tân An"
+      "Ấp Tân An",
+      "Ấp Đồng Rùm"
     ],
     "loai_don_vi": "Xã"
   },
@@ -1198,7 +1199,14 @@
       "Khu vực dọc QL 62",
       "Kp Tân Xuân 1",
       "Võ Ngọc Quận",
-      "KDC Trung tâm"
+      "KDC Trung tâm",
+      "đường Châu Văn Giác",
+      "đường Bùi Chí Nhuận",
+      "Đường Nguyễn Đình Chiều",
+      "đường Thủ Khoa Huân",
+      "Khu Phố 3",
+      "Đường Quách Văn Tuấn",
+      "khu phố Nhơn Bình"
     ]
   },
   "TN-MYTHANH": {
@@ -1639,7 +1647,10 @@
       "Khu vực trên đường ĐT.14",
       "Khu vực trên đường Nguyễn Văn Thậm ( Năm Hoàng)",
       "Khu vực Điền Dơi ( Cầu Long Thượng)",
-      "Khu vực trên đường Mỹ Lộc Phước Hậu"
+      "Khu vực trên đường Mỹ Lộc Phước Hậu",
+      "Khu vực từ Trường Tiểu học Long Thượng vào đường Ấp Chiến Lược (KDC tổ 17)",
+      "Khu vực trong KDC Phát Hải",
+      "Khu vực phía sau Nhà văn hóa Ấp Ngoài"
     ]
   },
   "TN-CANGIUOC": {
@@ -1910,7 +1921,11 @@
       "thuộc ấp Kim Định",
       "Khu vực trên đường Nguyễn An Ninh ( từ Nhà văn hóa Ấp 3 đến Cổng số 1 Bệnh Viện Đa Khoa Cần Giuộc)",
       "thuộc ấp 3",
-      "Ấp Kim Điền"
+      "Ấp Kim Điền",
+      "Khu vực trên đường Gia Phúc_KDC Thái Sơn",
+      "Khu vực trên đường D1",
+      "D2",
+      "D3 ( đối diện đường số 5 KCN Long Hậu )"
     ]
   },
   "TN-MYLOC": {
@@ -2412,7 +2427,8 @@
       "1 phân đường Lê Văn Vinh",
       "Đường Trần Thế Sinh: ấp Bến Lức 10",
       "Cơ Sở Giết Mổ Đại Nam",
-      "KDC Hoàng Long"
+      "KDC Hoàng Long",
+      "Quốc lộ 1"
     ]
   },
   "TN-LUONGHOA": {
@@ -3238,7 +3254,8 @@
       "khu vực Đường Gò Bà Sáu",
       "Kinh KT6",
       "Khu vực gần đường Nguyễn Thị Hạnh + 30/4",
-      "Đường Vĩnh Hưng - Thái Trị từ Đê Bao Thị Trấn cũ đến Bãi Rác và cặp đường Huỳnh Việt Thanh - ấp Bàu Nâu"
+      "Đường Vĩnh Hưng - Thái Trị từ Đê Bao Thị Trấn cũ đến Bãi Rác và cặp đường Huỳnh Việt Thanh - ấp Bàu Nâu",
+      "Đường tỉnh 831 gần cầu N1 - Ấp Chiến Thắng"
     ]
   },
   "TN-KHANHHUNG": {
@@ -3383,7 +3400,8 @@
       "Trạm T48/3 TB Anh Thái 2",
       "Trạm T11A/1 Lò mổ bò Nguyễn Hòa",
       "Trạm T15/1 TB Cây Me",
-      "Khu vực cặp kênh Cái Bát - Hưng Điền B: Đoạn qua cơ sở Xay Xát Dương Văn Tý đến nhà cô Hai Bích. ấp Ngã Tư"
+      "Khu vực cặp kênh Cái Bát - Hưng Điền B: Đoạn qua cơ sở Xay Xát Dương Văn Tý đến nhà cô Hai Bích. ấp Ngã Tư",
+      "Khu vực cặp Kênh 79: Đoạn từ Ngọn Cây Me đến giáp kênh Vàm Cỏ"
     ]
   },
   "TN-TANHUNG": {
@@ -3678,7 +3696,8 @@
       "ấp Bình Thạnh 2",
       "Thắp sáng thanh long Ông Hưởng",
       "ấp Thanh Hoà",
-      "Đường TL 827A (từ Trường Tiểu học Thanh Phú Long A đến đầu đường La Cua)"
+      "Đường TL 827A (từ Trường Tiểu học Thanh Phú Long A đến đầu đường La Cua)",
+      "Đường TL 827A (Khu vực Chợ Ngã Tư) ấp Thanh Tân"
     ]
   },
   "TN-VINHCONG": {
@@ -3863,7 +3882,8 @@
       "Đường dọc kênh Rạch Chùa ra sông vàm cỏ",
       "Đường 838C từ trường THCS Mỹ Quý đến cầu Đường Xuồng",
       "đến Sơ Rơ",
-      "Ấp Quéo 3"
+      "Ấp Quéo 3",
+      "Đường 838 từ Cây xăng Hiệp Sang đến Cửa khẩu Tho Mo"
     ]
   },
   "TN-VINHTHANH": {
@@ -3924,7 +3944,8 @@
       "Trạm T21/3/1 TB Nguyễn Văn Quý",
       "Trạm T29/1 HSX Hồ Văn Chính",
       "Trạm T13/1 TB Kênh T5 - TH",
-      "Trạm T102/1 Nuôi cá Dương Minh Tây"
+      "Trạm T102/1 Nuôi cá Dương Minh Tây",
+      "Khu vực cặp Kênh T35. ấp Gò Gòn"
     ]
   },
   "TN-DONGTHANH": {
@@ -4003,7 +4024,8 @@
       "Đường đá từ quán tạp hóa Ông Mười Lợi đến quán Ông Dĩ ( ấp 3 Mỹ Thạnh Đông Củ)  ấp Mỹ Hưng",
       "Đường Huỳnh Châu Sổ từ huyện Đội đến Giáo xứ Đức Huệ ấp Mỹ Phát",
       "Đường Ấp 5 Mỹ Thạnh Đông",
-      "từ khu nhà Ông Út Minh đến  Bến Lái"
+      "từ khu nhà Ông Út Minh đến  Bến Lái",
+      "Đường tỉnh 839 từ uống tóc Thanh Nga ( Ấp 3 Mỹ Thạnh Đông Củ) đến Đường Biên giới  ấp Mỹ Thạnh Đông"
     ]
   },
   "TN-TANTAP": {
@@ -4091,7 +4113,9 @@
       "Khu vực gần cuối đường Xóm Tiệm",
       "thuộc ấp Đông Bình",
       "Khu vực trên đường Xóm Tiệm ( gần Cầu Đồng Tâm)",
-      "Khu vực trên đường Đê Vĩnh Tân ( gần Thánh Thất Phước Vĩnh Đông)"
+      "Khu vực trên đường Đê Vĩnh Tân ( gần Thánh Thất Phước Vĩnh Đông)",
+      "Khu vực từ Cầu Tắc Cạn đến cuối đường Xóm Tiệm",
+      "Khu vực trên đường Phạm Văn Tài ( đoạn từ Chợ Tân Tập đến Bến Phà Vĩnh Đông)"
     ]
   },
   "TN-TUYENTHANH": {
@@ -4311,7 +4335,8 @@
       "Kinh 915",
       "Kinh Trại Lòn",
       "Kinh Đường Cắt - Ấp Trại Lòn",
-      "Đường Kinh 5000 - Ấp Trại Lòn"
+      "Đường Kinh 5000 - Ấp Trại Lòn",
+      "- Ấp Tân Thành"
     ]
   },
   "TN-NHONHOALAP": {
@@ -4840,7 +4865,8 @@
       "Cụm dân cư Tân Lập và Chợ Tân Lập - Ấp 2",
       "Cụm dân cư Nhơn Hòa Lập - Ấp 2",
       "các ấp 5",
-      "6 và 7"
+      "6 và 7",
+      "Đường tỉnh 837 từ đầu Kinh Quy đến Cầu Bùi Mới. Ấp 1"
     ],
     "loai_don_vi": "Xã"
   },
@@ -6436,6 +6462,33 @@
     "ma_dien_luc": "PB0614",
     "khu_pho": [
       "Hợp tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-TANTHANH-4": {
+    "ten_phuong": "Tân Thành",
+    "ten_huyen": "Kiến Tường",
+    "ma_dien_luc": "PB0605",
+    "khu_pho": [
+      "Cụm DCVL"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-HUNGDIENTUCAUKINHT7DENTRAINUOITOMTRANTHITHUY": {
+    "ten_phuong": "Hưng Điền  từ cầu Kinh T7 đến Trại nuôi tôm Trần Thị Thúy",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "Khu vực gần UBND"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-VINHTHANH-3": {
+    "ten_phuong": "Vĩnh Thạnh)",
+    "ten_huyen": "Tân Hưng",
+    "ma_dien_luc": "PB0613",
+    "khu_pho": [
+      "- Khu vực cặp lộ Tân Hưng - Hưng Thạnh (hướng về khu di tích lịch sử Gò Gòn - Ủy ban"
     ],
     "loai_don_vi": "Xã"
   }
