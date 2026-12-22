@@ -149,7 +149,8 @@
       "Nguyễn Văn Toàn\nVNPT Tây Ninh\nBưu điện Gò Dầu\nCông an",
       "Khu phố Trâm Vàng",
       "Khu phố Thanh Bình A",
-      "Khu phố Thanh Phước"
+      "Khu phố Thanh Phước",
+      "Khu phố Xóm Mới"
     ],
     "loai_don_vi": "Phường"
   },
@@ -2428,7 +2429,9 @@
       "Đường Trần Thế Sinh: ấp Bến Lức 10",
       "Cơ Sở Giết Mổ Đại Nam",
       "KDC Hoàng Long",
-      "Quốc lộ 1"
+      "Quốc lộ 1",
+      "Đường Nguyễn Văn Nhâm ấp Phước Tú",
+      "Đường ĐT 824 ấp 1A"
     ]
   },
   "TN-LUONGHOA": {
@@ -2706,7 +2709,8 @@
       "QL50 đoạn từ Nhà may Xuân đến quán café Tám Nghiêm thuộc Ấp Phước Đông",
       "Bên tay trái QL50 đoạn từ Cây Xăng Phước Đông đến Ngã 3 Kinh thuộc Ấp Phước Đông",
       "Ấp Ao Gòn",
-      "Ấp Xóm Chùa"
+      "Ấp Xóm Chùa",
+      "QL 50 đoạn từ Ngã 3 Tân Lân đến Ngã 4 Chợ Trạm và toàn bộ Đường tránh TTCĐ thuộc ấp Ao Gòn"
     ]
   },
   "TN-RACHKIEN": {
@@ -4985,7 +4989,8 @@
       "Một phần",
       "Ấp Bình Thạnh 3",
       "Khu vực dọc Quốc Lộ 1A từ Vòng Xoay Nghĩa Trang đến Cầu Ván",
-      "ấp 3"
+      "ấp 3",
+      "1"
     ],
     "loai_don_vi": "Phường"
   },
@@ -6489,6 +6494,15 @@
     "ma_dien_luc": "PB0613",
     "khu_pho": [
       "- Khu vực cặp lộ Tân Hưng - Hưng Thạnh (hướng về khu di tích lịch sử Gò Gòn - Ủy ban"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-THANHLOIDOANTUCAUXANGLONDENCAUKENH2": {
+    "ten_phuong": "Thạnh Lợi đoạn từ Cầu Xáng Lớn đến cầu Kênh 2",
+    "ten_huyen": "Bến Lức",
+    "ma_dien_luc": "PB0606",
+    "khu_pho": [
+      "ấp 5B Lương Bình"
     ],
     "loai_don_vi": "Xã"
   }
