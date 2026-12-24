@@ -168,7 +168,8 @@
       "Khu phố Cây Trắc",
       "Khu phố Lộc Khê",
       "Khu phố Phước Đức B",
-      "Khu phố Phước Đức A"
+      "Khu phố Phước Đức A",
+      "Hà Văn Thông\nLê Thế Toàn\nNguyễn Thị Kim Thảo\nTrường Tiểu học Bến Đình\nKhu phố Phước Đức B"
     ],
     "loai_don_vi": "Phường"
   },
@@ -1035,7 +1036,9 @@
       "Đườn Phạm Văn Ngô",
       "khu phố Thủ Tưu",
       "khu phố Nhơn Hậu",
-      "Đường Kênh T3"
+      "Đường Kênh T3",
+      "Dọc đường Vành Đại Tân An",
+      "Đường Nguyễn Huỳnh Đức"
     ]
   },
   "TN-LONGAN": {
@@ -1936,7 +1939,8 @@
       "Khu vực trên đường Gia Phúc_KDC Thái Sơn",
       "Khu vực trên đường D1",
       "D2",
-      "D3 ( đối diện đường số 5 KCN Long Hậu )"
+      "D3 ( đối diện đường số 5 KCN Long Hậu )",
+      "Khu vực Ngã 3 Tám Chẽo (trên đường QL50 )"
     ]
   },
   "TN-MYLOC": {
@@ -2725,7 +2729,9 @@
       "Bên tay trái QL50 đoạn từ Cây Xăng Phước Đông đến Ngã 3 Kinh thuộc Ấp Phước Đông",
       "Ấp Ao Gòn",
       "Ấp Xóm Chùa",
-      "QL 50 đoạn từ Ngã 3 Tân Lân đến Ngã 4 Chợ Trạm và toàn bộ Đường tránh TTCĐ thuộc ấp Ao Gòn"
+      "QL 50 đoạn từ Ngã 3 Tân Lân đến Ngã 4 Chợ Trạm và toàn bộ Đường tránh TTCĐ thuộc ấp Ao Gòn",
+      "Đường Xóm Mương thuộc ấp Cầu Nổi",
+      "Ấp Cầu Nổi"
     ]
   },
   "TN-RACHKIEN": {
@@ -3491,7 +3497,12 @@
       "Khu vực cặp Sông Vàm Cỏ Tây: Đoạn từ bến đò Ngã Năm cũ (nhà chú 2 Đại) đến cầu kênh 504",
       "cặp kênh 504 Nối Dài",
       "Trạm T48A/1 XX Nguyễn Văn Vụ",
-      "Trạm T04/1 TB HTX NN Vĩnh Ngân"
+      "Trạm T04/1 TB HTX NN Vĩnh Ngân",
+      "Khu vực cặp kênh Thầu",
+      "kênh Cả Sách",
+      "kênh Cả Nổ. Ấp Vĩnh Lợi",
+      "kênh Cả Sách. Ấp Cả Nga",
+      "Khu vực cặp đường tỉnh 819: Đoạn từ  Điểm dừng chân Bình Trang Hoang đến cầu Kênh Tập Đoàn 8. ấp Gò Thuyền"
     ]
   },
   "TN-VINHCHAU": {
@@ -3551,7 +3562,8 @@
       "Trạm T115T/01 TB Kênh Dương Văn Dương I",
       "Trạm T29/1 TB Kênh 1/5",
       "Trạm T51/2 HSX Kim Cương",
-      "Trạm T56/2 TB THT Phạm Hùng"
+      "Trạm T56/2 TB THT Phạm Hùng",
+      "+ Khu vực cặp đường tỉnh 819: Đoạn từ cầu Cả Nổ đến gần cầu Kênh Tỉnh. Ấp Vĩnh Ân"
     ]
   },
   "TN-CHAU": {
@@ -3648,7 +3660,8 @@
       "Thắp sáng thanh long Trương Minh Dũng",
       "ấp Hội Xuân",
       "Cơ sở mua bán thanh long Trần Thị Huệ",
-      "Đường 30/4 (Từ Cầu Bà Trường đến đầu đường Cầu liên xã)"
+      "Đường 30/4 (Từ Cầu Bà Trường đến đầu đường Cầu liên xã)",
+      "Đường 30/4 (Từ Km+1 đến Cống Cầu Đình)"
     ]
   },
   "TN-THUANMY": {
@@ -4532,7 +4545,8 @@
       "Ông Nhi",
       "Thắp sáng thanh long Lê Vĩnh Ân",
       "Đường đan",
-      "Long Trường"
+      "Long Trường",
+      "Đường TL 827A (Khu vực Tạp Hóa Bảy Chào)"
     ]
   },
   "TN-NINHTHANH-2": {
@@ -4705,7 +4719,10 @@
       "Đường TL 834D",
       "Âp 7",
       "Dọc theo đường Quốc Lộ 62",
-      "Ấp 4"
+      "Ấp 4",
+      "Đườnh TL 834D",
+      "Dọc đường Quốc Lộ 62",
+      "Ấp Rạch Chanh"
     ],
     "loai_don_vi": "Xã"
   },
