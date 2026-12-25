@@ -970,7 +970,8 @@
       "TRƯỜNG MẦM NON TÂN AN - Số 02 Lê Văn Yên khu phố Nhơn Thuận",
       "Đường Lê Văn Cảng",
       "đỗ Văn Giàu",
-      "Dọc đường Tỉnh lộ 833 từ ngã tư vành đai đến Cống Liễu"
+      "Dọc đường Tỉnh lộ 833 từ ngã tư vành đai đến Cống Liễu",
+      "Đường Nguyễn Văn Nhâm"
     ]
   },
   "TN-KHANHHAU": {
@@ -1941,7 +1942,15 @@
       "Khu vực trên đường D1",
       "D2",
       "D3 ( đối diện đường số 5 KCN Long Hậu )",
-      "Khu vực Ngã 3 Tám Chẽo (trên đường QL50 )"
+      "Khu vực Ngã 3 Tám Chẽo (trên đường QL50 )",
+      "Khu vực Lô B khu lưu trú KCN Long Hậu",
+      "Khu vực Lô A",
+      "C",
+      "D khu lưu trú KCN Long Hậu",
+      "Khu vực từ trạm 110kV Cần Giuộc (QL50) đến đường Lương Văn Bào",
+      "đến Ngã tư Gia Bảo (tuyến tránh QL.50)",
+      "đến Vòng Xoay Ngã 5 Mũi Tàu (QL50)",
+      "đến Vòng Xoay Tân Kim (QL50)"
     ]
   },
   "TN-MYLOC": {
@@ -2044,7 +2053,8 @@
       "Khu vực Trường THCS Hồ Văn Long_QL.50 đến Cao Gia Trang",
       "Khu vực trên đường ĐT.835B ( đoạn từ đầu đường Tịnh Thất Bát Nhã đến đầu đường Kênh 5 Mênh )",
       "Khu vực trên đường ĐT.835B ( đoạn từ Tiệm tập hóa Út Vẹn đến Trường tiểu học Lộc Tiền)",
-      "Khu vực trên đường Huỳnh Thị Luông"
+      "Khu vực trên đường Huỳnh Thị Luông",
+      "Khu vực trên đường ĐT.835B ( từ ngã 3 Phước Hậu đến ngã Tư Phước Lý)"
     ]
   },
   "TN-PHUOCVINHTAY": {
@@ -2101,7 +2111,8 @@
       "thuộc ấp 2",
       "Khu vực gần cuối đường Cầu Kinh",
       "thuộc ấp 1",
-      "Khu vực trên đường Nguyễn Thị Bài"
+      "Khu vực trên đường Nguyễn Thị Bài",
+      "ấp Tây Phú"
     ]
   },
   "TN-MOCHOA": {
@@ -3432,7 +3443,12 @@
       "Trạm T11A/1 Lò mổ bò Nguyễn Hòa",
       "Trạm T15/1 TB Cây Me",
       "Khu vực cặp kênh Cái Bát - Hưng Điền B: Đoạn qua cơ sở Xay Xát Dương Văn Tý đến nhà cô Hai Bích. ấp Ngã Tư",
-      "Khu vực cặp Kênh 79: Đoạn từ Ngọn Cây Me đến giáp kênh Vàm Cỏ"
+      "Khu vực cặp Kênh 79: Đoạn từ Ngọn Cây Me đến giáp kênh Vàm Cỏ",
+      "Trạm T16/1 XX Phạm Văn Lực",
+      "Trạm T18A/1 TB Hà Văn Nguyên",
+      "Trạm T39A/1 TB Mai Thị Kim Nhành",
+      "Trạm T6/1 TB Nguyễn Văn Nhanh",
+      "Trạm TT17/1 TB KT9"
     ]
   },
   "TN-TANHUNG": {
@@ -4154,7 +4170,10 @@
       "Khu vực trên đường Xóm Tiệm ( gần Cầu Đồng Tâm)",
       "Khu vực trên đường Đê Vĩnh Tân ( gần Thánh Thất Phước Vĩnh Đông)",
       "Khu vực từ Cầu Tắc Cạn đến cuối đường Xóm Tiệm",
-      "Khu vực trên đường Phạm Văn Tài ( đoạn từ Chợ Tân Tập đến Bến Phà Vĩnh Đông)"
+      "Khu vực trên đường Phạm Văn Tài ( đoạn từ Chợ Tân Tập đến Bến Phà Vĩnh Đông)",
+      "Khu vực từ Kênh Nước Mặn đến Trường THPT&THCS Nguyễn Thị Một ( Đường ĐT.826C)",
+      "đến Ngã 3 đường Nguyễn An Ninh và đường Nguyễn Thị Bảy",
+      "Khu vực Ngã Tư Đông Thạnh đến Ngã Tư Chợ Trạm (ĐT.830) đến Cống Ba Mau (TL.19) đến đầu đường Nguyễn Thị Bài (QL50)"
     ]
   },
   "TN-TUYENTHANH": {
