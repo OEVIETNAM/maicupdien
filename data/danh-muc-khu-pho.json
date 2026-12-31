@@ -974,7 +974,8 @@
       "Đường Lê Văn Cảng",
       "đỗ Văn Giàu",
       "Dọc đường Tỉnh lộ 833 từ ngã tư vành đai đến Cống Liễu",
-      "Đường Nguyễn Văn Nhâm"
+      "Đường Nguyễn Văn Nhâm",
+      "Đường Nguyễn Thị Chữ"
     ]
   },
   "TN-KHANHHAU": {
@@ -1674,7 +1675,8 @@
       "Khu vực từ Trường Tiểu học Long Thượng vào đường Ấp Chiến Lược (KDC tổ 17)",
       "Khu vực trong KDC Phát Hải",
       "Khu vực phía sau Nhà văn hóa Ấp Ngoài",
-      "Khu vực gần Thiền viện Bửu Minh (trên đường ĐT.835B )"
+      "Khu vực gần Thiền viện Bửu Minh (trên đường ĐT.835B )",
+      "Khu vực trên đường Trần Thị Tám hướng ra Ba Làng"
     ]
   },
   "TN-CANGIUOC": {
@@ -1958,7 +1960,8 @@
       "Khu vực từ trạm 110kV Cần Giuộc (QL50) đến đường Lương Văn Bào",
       "đến Ngã tư Gia Bảo (tuyến tránh QL.50)",
       "đến Vòng Xoay Ngã 5 Mũi Tàu (QL50)",
-      "đến Vòng Xoay Tân Kim (QL50)"
+      "đến Vòng Xoay Tân Kim (QL50)",
+      "Khu vực từ đường đê Kim Định đến đình Trị Yên"
     ]
   },
   "TN-MYLOC": {
@@ -2062,7 +2065,8 @@
       "Khu vực trên đường ĐT.835B ( đoạn từ đầu đường Tịnh Thất Bát Nhã đến đầu đường Kênh 5 Mênh )",
       "Khu vực trên đường ĐT.835B ( đoạn từ Tiệm tập hóa Út Vẹn đến Trường tiểu học Lộc Tiền)",
       "Khu vực trên đường Huỳnh Thị Luông",
-      "Khu vực trên đường ĐT.835B ( từ ngã 3 Phước Hậu đến ngã Tư Phước Lý)"
+      "Khu vực trên đường ĐT.835B ( từ ngã 3 Phước Hậu đến ngã Tư Phước Lý)",
+      "Khu vực trên đường Cộng đồng Lộc Hậu ( đoạn từ Đại lý bia Tấn Lộc đến đầu đường Nguyễn Thị Bầy)"
     ]
   },
   "TN-PHUOCVINHTAY": {
@@ -3354,7 +3358,9 @@
       "gần Kinh T4 Nối Dài",
       "Đường Vĩnh Hưng-Thái Trị (gần CDC Thái Trị - ấp Thái Trị",
       "Đường Vĩnh Hưng-Thái Trị (đoạn giữa Kinh Hưng Điền và Sông Long Khốt) - ấp Thái Trị",
-      "Đường Tuần tra biên giới từ cửa khẩu hướng về kinh Gò Nhỏ"
+      "Đường Tuần tra biên giới từ cửa khẩu hướng về kinh Gò Nhỏ",
+      "Đường Bờ nam Sông Long Khốt",
+      "gần Kênh T4B"
     ]
   },
   "TN-HUNGDIEN": {
@@ -3698,7 +3704,40 @@
       "Hộ thắp sáng thanh long Trần Văn Tưng",
       "Đường Liên Ấp 2-5 (khu vực Cầu Chợ Giữa)",
       "Đường TL 827A (khu vực Hương Sen Quán)",
-      "Đường TL 827B (khu vực Thánh thất Phú Ngãi Trị)"
+      "Đường TL 827B (khu vực Thánh thất Phú Ngãi Trị)",
+      "Hộ thắp sáng thanh long Đồng Thị Thương",
+      "Hộ thắp sáng thanh long Hồ hải Âu",
+      "Đường TL 827A (khu vực Trường Nguyễn Thông)",
+      "Đường Kênh T4 Hiệp Thạnh",
+      "Hộ thắp sáng thanh long Lê Văn Trung",
+      "Đường Hiệp Thạnh - Phú Ngãi Trị (khu vực Trường tiểu học Hiệp Thạnh)",
+      "Hộ thắp sáng thanh long Nguyễn Minh Tuấn 1",
+      "Hộ thắp sáng thanh long Đinh Hữu Nghĩa",
+      "Cơ sở thu mua thanh long Chín Mai 1",
+      "Hộ thắp sáng thanh long Lê Thị Nho",
+      "Đường 30/4 (khu vực Cầu Rạch Chùa)",
+      "Đường 30/4 (khu vực ngã tư giáp đường Vành đai Tầm Vu)",
+      "Hộ thắp sáng thanh long Nguyễn Minh Tường",
+      "Trung Tâm chăm sóc xe Ô tô Trần Nhã",
+      "Hộ thắp sáng thanh long Nguyễn Thành Lập",
+      "Cơ sở thu mua thanh long Khánh Ngọc",
+      "Hộ thắp sáng thanh long Trần Văn Cứ",
+      "Hộ thắp sáng thanh long Nguyễn Thị Minh Đấu 1",
+      "Hộ thắp sáng thanh long Trần Khắc Huy",
+      "ấp Phú Thạnh",
+      "Đường Kênh ấp 4",
+      "Hộ thắp sáng thanh long Trương Thị Mỹ Linh",
+      "Hộ thắp sáng thanh long Lê Hùng Cường",
+      "Đường ấp Bảy Miễu",
+      "Hộ thắp sáng thanh long Nguyễn Minh Tuấn",
+      "Hộ thắp sáng thanh long Huỳnh Văn Mi",
+      "Đường Cầu Vuông-Tham Nhiên",
+      "Đường TL 827B (khu vực Trường Tiểu Học Trần Văn Ngạn )",
+      "Hộ thắp sáng thanh long Nguyễn Hữu Thiêm",
+      "Hộ thắp sáng thanh long Huỳnh Văn Xoàng",
+      "Đường Ấp Phú Xuân 1 (khu vực giáp đê bao Sông Vàm Cỏ Tây)",
+      "Hộ thắp sáng thanh long Trương Công Lộc 1",
+      "Đường Ấp Phú Xuân 1 (khu vực Đình Phú Xuân)"
     ]
   },
   "TN-THUANMY": {
@@ -3991,7 +4030,9 @@
       "Đường 838C từ trường THCS Mỹ Quý đến cầu Đường Xuồng",
       "đến Sơ Rơ",
       "Ấp Quéo 3",
-      "Đường 838 từ Cây xăng Hiệp Sang đến Cửa khẩu Tho Mo"
+      "Đường 838 từ Cây xăng Hiệp Sang đến Cửa khẩu Tho Mo",
+      "Đường cầu trường chính đến khu trường tiểu học Mỹ Thạnh Bắc hướng ra cầu Ông Bước và hướng ra Ông Bao",
+      "hướng vô nhà Ông Tư Quyết"
     ]
   },
   "TN-VINHTHANH": {
@@ -4619,7 +4660,10 @@
       "Thắp sáng thanh long Lê Vĩnh Ân",
       "Đường đan",
       "Long Trường",
-      "Đường TL 827A (Khu vực Tạp Hóa Bảy Chào)"
+      "Đường TL 827A (Khu vực Tạp Hóa Bảy Chào)",
+      "Đường Kênh Đội",
+      "Đường Cầu Vuông-Cầu Đôi (Khu vực trạm Y Tế An Lục Long)",
+      "Đường Kênh 30/4"
     ]
   },
   "TN-NINHTHANH-2": {
@@ -5177,7 +5221,8 @@
       "Ấp ấp Hòa Tây",
       "Đường Bình Hòa Nam từ Vật liệu xây dựng Thoại Mai đến đầu đường tuyến số 10",
       "ấp Thanh Hoà",
-      "1 phần"
+      "1 phần",
+      "Đường kênh Lò Đường từ đầu đường tỉnh 816 ra sông vàm cỏ"
     ],
     "loai_don_vi": "Xã"
   },
