@@ -846,7 +846,8 @@
       "Ấp Thanh Thuận",
       "Khu phố Hiệp Hòa",
       "Khu phố Hiệp Định",
-      "Khu phố Hiệp Long"
+      "Khu phố Hiệp Long",
+      "Khu pố Hiệp An"
     ],
     "loai_don_vi": "Phường"
   },
@@ -1223,7 +1224,11 @@
       "Nguyễn Trung Trực",
       "Đường Trương Định",
       "Bạch Đằng",
-      "Huỳnh Thị Mai thuộc Kp Tân Xuân 2"
+      "Huỳnh Thị Mai thuộc Kp Tân Xuân 2",
+      "Nguyễn Đình Chiểu",
+      "Võ Công Tồn",
+      "Phan Chu Trinh",
+      "Cách Mạng Tháng Tám"
     ]
   },
   "TN-MYTHANH": {
@@ -1668,7 +1673,8 @@
       "Khu vực trên đường Mỹ Lộc Phước Hậu",
       "Khu vực từ Trường Tiểu học Long Thượng vào đường Ấp Chiến Lược (KDC tổ 17)",
       "Khu vực trong KDC Phát Hải",
-      "Khu vực phía sau Nhà văn hóa Ấp Ngoài"
+      "Khu vực phía sau Nhà văn hóa Ấp Ngoài",
+      "Khu vực gần Thiền viện Bửu Minh (trên đường ĐT.835B )"
     ]
   },
   "TN-CANGIUOC": {
@@ -3206,7 +3212,8 @@
       "Khu vực Đường Lê Duẩn: ấp Tuyên Nhơn",
       "Khu vực Đường Nguyễn Bình: ấp Bún Bà Của",
       "Khu vực Ngã 4 Bệnh Viện đến cống Trung Tâm cặp QL N 2: ấp Thuỷ Đông",
-      "Khu vực CDC Thuận Nghĩa Hoà: ấp Thuận Nghĩa Hoà"
+      "Khu vực CDC Thuận Nghĩa Hoà: ấp Thuận Nghĩa Hoà",
+      "Khu vực Khu dân cư Thạnh An - ấp Thạnh An"
     ]
   },
   "TN-TUYENBINH": {
@@ -3346,7 +3353,8 @@
       "Cặp Kinh Hưng Điền",
       "gần Kinh T4 Nối Dài",
       "Đường Vĩnh Hưng-Thái Trị (gần CDC Thái Trị - ấp Thái Trị",
-      "Đường Vĩnh Hưng-Thái Trị (đoạn giữa Kinh Hưng Điền và Sông Long Khốt) - ấp Thái Trị"
+      "Đường Vĩnh Hưng-Thái Trị (đoạn giữa Kinh Hưng Điền và Sông Long Khốt) - ấp Thái Trị",
+      "Đường Tuần tra biên giới từ cửa khẩu hướng về kinh Gò Nhỏ"
     ]
   },
   "TN-HUNGDIEN": {
@@ -3685,7 +3693,12 @@
       "ấp Hội Xuân",
       "Cơ sở mua bán thanh long Trần Thị Huệ",
       "Đường 30/4 (Từ Cầu Bà Trường đến đầu đường Cầu liên xã)",
-      "Đường 30/4 (Từ Km+1 đến Cống Cầu Đình)"
+      "Đường 30/4 (Từ Km+1 đến Cống Cầu Đình)",
+      "Đường Liên Ấp 2-5 (khu vực Công Viên Hiệp Thạnh)",
+      "Hộ thắp sáng thanh long Trần Văn Tưng",
+      "Đường Liên Ấp 2-5 (khu vực Cầu Chợ Giữa)",
+      "Đường TL 827A (khu vực Hương Sen Quán)",
+      "Đường TL 827B (khu vực Thánh thất Phú Ngãi Trị)"
     ]
   },
   "TN-THUANMY": {
@@ -3809,7 +3822,40 @@
       "Bình Cang",
       "Nhà Bia tưởng niệm Liệt Sĩ)",
       "ấp Hòa Phú 1",
-      "Đường Dĩ An (đoạn giáp ranh ấp An Thạnh đến Đình Hòa Điều) ấp Hòa Điều"
+      "Đường Dĩ An (đoạn giáp ranh ấp An Thạnh đến Đình Hòa Điều) ấp Hòa Điều",
+      "Hộ thắp sáng thanh long Nguyễn Thị Bé Tư",
+      "Hộ thắp sáng thanh long Võ Thị Đạo",
+      "Đường An Thạnh (Khu vực Chùa Hòa Linh)",
+      "Đường Bình Cang (khu vực giáp với đường An Thạnh (hướng về cầu Phú Tâm)",
+      "Hộ thắp sáng thanh long Nguyễn Văn Huỳnh",
+      "Hộ thắp sáng thanh long Võ Thị Thắng",
+      "Đường Phạm Văn Điền (khu vực quán ẩm thực sân vườn Cô Ba)",
+      "Hộ thắp sáng thanh long Võ Minh Long",
+      "Hộ thắp sáng thanh long Võ Thị Giao",
+      "Đường Phạm Văn Điền (khu vực Vận tải Thường)",
+      "Hộ thắp sáng thanh long Nguyễn Văn Diễm",
+      "Hộ thắp sáng thanh long Võ Minh Triết",
+      "Đường An Thạnh (Khu vực Vườn Sen nhà Xù hướng về Cầu Phú Trung)",
+      "Đường Long Khánh (Khu vực Vườn lan Long An)",
+      "Hộ thắp sáng thanh long Nguyễn Văn Hoảnh",
+      "Hộ thắp sáng thanh long Võ Văn kính",
+      "Đường đan (khu vực Đình thần Vĩnh Bình)",
+      "Hộ thắp sáng thanh long Nguyễn Văn Lữ",
+      "Hộ thắp sáng thanh long Đặng Tấn Phước",
+      "Đường Lộ Dừa (khu vực Chùa Vĩnh Hưng)",
+      "Hộ thắp sáng thanh long Trương Thị Điệp 1",
+      "Hộ thắp sáng thanh long Võ Văn Lăng",
+      "Hộ thắp sáng thanh long Phạm Văn Hòa",
+      "Hộ thắp sáng thanh long Nguyễn Văn Phê",
+      "Hộ thắp sáng thanh long Phạm Văn Minh",
+      "Hộ thắp sáng thanh long Nguyễn Hoàng Tuân",
+      "Hộ thắp sáng thanh long Nguyễn Văn Thanh",
+      "Đường TL 827B (khu vực Chùa Từ Vân)",
+      "Đường đan (khu vực Spa Lam Trúc)",
+      "Hộ thắp sáng thanh long Hà Văn Nhị",
+      "Hộ Sấy lúa Huỳnh Văn Việt",
+      "Hộ thắp sáng thanh long Võ Văn Tấn",
+      "Hộ thắp sáng thanh long Đinh Tiến Dũng"
     ]
   },
   "TN-DUCLAP": {
@@ -6580,6 +6626,24 @@
     "ma_dien_luc": "PB0605",
     "khu_pho": [
       "Ấp Bình Hòa Tây"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-BOSUAHAUNGHIA": {
+    "ten_phuong": "bò sữa Hậu Nghĩa",
+    "ten_huyen": "Đức Hòa",
+    "ma_dien_luc": "PB0603",
+    "khu_pho": [
+      "Hợp tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-BOSUA9006": {
+    "ten_phuong": "bò sữa 9006",
+    "ten_huyen": "Đức Hòa",
+    "ma_dien_luc": "PB0603",
+    "khu_pho": [
+      "Hợp tác"
     ],
     "loai_don_vi": "Xã"
   }
