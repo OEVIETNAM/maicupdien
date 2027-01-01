@@ -1525,7 +1525,8 @@
       "KDC Tân Đức",
       "KDC Tân Đức ấp Bình Tiền 1",
       "Ấp 1A",
-      "1 phần Khu vực 2"
+      "1 phần Khu vực 2",
+      "Ấp Bình Tiền"
     ]
   },
   "TN-HAUNGHIA": {
@@ -2066,7 +2067,8 @@
       "Khu vực trên đường ĐT.835B ( đoạn từ Tiệm tập hóa Út Vẹn đến Trường tiểu học Lộc Tiền)",
       "Khu vực trên đường Huỳnh Thị Luông",
       "Khu vực trên đường ĐT.835B ( từ ngã 3 Phước Hậu đến ngã Tư Phước Lý)",
-      "Khu vực trên đường Cộng đồng Lộc Hậu ( đoạn từ Đại lý bia Tấn Lộc đến đầu đường Nguyễn Thị Bầy)"
+      "Khu vực trên đường Cộng đồng Lộc Hậu ( đoạn từ Đại lý bia Tấn Lộc đến đầu đường Nguyễn Thị Bầy)",
+      "Khu vực trên đường Chùa Thiên Mụ"
     ]
   },
   "TN-PHUOCVINHTAY": {
@@ -2349,7 +2351,8 @@
       "Đường QL 62 đoạn Cầu Mộc Hóa đến Ngã 4 Bình Hiệp",
       "Đường QL 62 đoạn từ Ngã 4 Bình Hiệp đến Tiểu Đoàn 1",
       "Ấp Ông Nhan Tây và Ấp Bình Tân",
-      "Đường QL62 đoạn từ Tiểu Đoàn 1 đến TT Nghiên Cứu"
+      "Đường QL62 đoạn từ Tiểu Đoàn 1 đến TT Nghiên Cứu",
+      "Ấp Hiệp Thạnh"
     ]
   },
   "TN-BINHPHONGTHANH": {
@@ -2475,7 +2478,9 @@
       "Quốc lộ 1",
       "Đường Nguyễn Văn Nhâm ấp Phước Tú",
       "Đường ĐT 824 ấp 1A",
-      "1 phần Ấp 1B Thanh Phú"
+      "1 phần Ấp 1B Thanh Phú",
+      "Lò quay Chín Dẫn",
+      "KDC Long Phú"
     ]
   },
   "TN-LUONGHOA": {
@@ -3062,7 +3067,9 @@
       "Đường Hòa Hiệp 2 từ Quán Khô Bò 5 Chớ đến đường Hồ Chí Minh",
       "ấp Hòa Thuận",
       "Đường Bàu Trai từ Cây xăng Trường Phúc đến gần Vật liệu Xây Dựng Đa Phước",
-      "Đường Hốc Thơm"
+      "Đường Hốc Thơm",
+      "Đường Ấp Chánh đến vô xóm",
+      "đến khu nhà Ông Thoảng ấp Hòa Hiệp 1"
     ]
   },
   "TN-ANNINH": {
@@ -3312,7 +3319,8 @@
       "Kinh KT6",
       "Khu vực gần đường Nguyễn Thị Hạnh + 30/4",
       "Đường Vĩnh Hưng - Thái Trị từ Đê Bao Thị Trấn cũ đến Bãi Rác và cặp đường Huỳnh Việt Thanh - ấp Bàu Nâu",
-      "Đường tỉnh 831 gần cầu N1 - Ấp Chiến Thắng"
+      "Đường tỉnh 831 gần cầu N1 - Ấp Chiến Thắng",
+      "Đường Vĩnh Hưng-Thái Trị"
     ]
   },
   "TN-KHANHHUNG": {
@@ -3737,7 +3745,31 @@
       "Hộ thắp sáng thanh long Huỳnh Văn Xoàng",
       "Đường Ấp Phú Xuân 1 (khu vực giáp đê bao Sông Vàm Cỏ Tây)",
       "Hộ thắp sáng thanh long Trương Công Lộc 1",
-      "Đường Ấp Phú Xuân 1 (khu vực Đình Phú Xuân)"
+      "Đường Ấp Phú Xuân 1 (khu vực Đình Phú Xuân)",
+      "Hộ thắp sáng thanh long Nguyễn Huệ Hoàng",
+      "Hộ thắp sáng thanh long Cù Khắc Sang",
+      "Đường Cống Năm Bắc (Khu vực Dự án Trung tâm hành chính mới)",
+      "Đường TL 827B (khu vực Giếng nước 2 Thông )",
+      "Hộ thắp sáng thanh long Trương Văn Việt 1",
+      "Hộ thắp sáng thanh long Nguyễn Thị Thùy Trang",
+      "Đường Ấp Phú Xuân 2",
+      "Cơ sở thu mua thanh long Thanh Châu 2",
+      "Hộ thắp sáng thanh long Trương Đình Nhân",
+      "Hộ thắp sáng thanh long Trương Văn Tiết",
+      "Cơ sở thu mua thanh long Hai Thành 3",
+      "Hộ thắp sáng thanh long Huỳnh Hữu Dũng",
+      "Cơ sở thu mua thanh long Thành Đạt 2",
+      "Hộ thắp sáng thanh long Cao Thị Kim Loan",
+      "Hộ thắp sáng thanh long Lê Văn Màu",
+      "Hộ thắp sáng thanh long Huỳnh Trọng Nhân",
+      "Hộ thắp sáng thanh long Lê Ta Lin 1",
+      "Hộ thắp sáng thanh long Nguyễn Thị Quang",
+      "Hộ thắp sáng thanh long Lữ  Thị Hoàng",
+      "Hộ thắp sáng thanh long Nguyễn Thế Vì",
+      "Hộ thắp sáng thanh long Huỳnh Hữu Tiền 2",
+      "Hộ thắp sáng thanh long Trương Thị Thắm",
+      "Hộ thắp sáng thanh long Nguyễn Văn Dù",
+      "Hộ thắp sáng thanh long Trương Vĩnh Hưng"
     ]
   },
   "TN-THUANMY": {
@@ -3810,7 +3842,12 @@
       "Thắp sáng thanh long Ông Hưởng",
       "ấp Thanh Hoà",
       "Đường TL 827A (từ Trường Tiểu học Thanh Phú Long A đến đầu đường La Cua)",
-      "Đường TL 827A (Khu vực Chợ Ngã Tư) ấp Thanh Tân"
+      "Đường TL 827A (Khu vực Chợ Ngã Tư) ấp Thanh Tân",
+      "Đường lộ Ông Lai (Khu vực Chùa Cô Ba)",
+      "Đường đan Thanh Quới (khu vực Bửu Sơn Kỳ Hương)",
+      "Đường 30/4 Thanh Phú Long (gần Cầu Sắt 30/4)",
+      "Đường đan (khu vực Đình phú Tây A)",
+      "Đường Ấp Bình Thạnh 2 (khu vực Farm Thuận Mỹ)"
     ]
   },
   "TN-VINHCONG": {
@@ -4664,7 +4701,9 @@
       "Đường TL 827A (Khu vực Tạp Hóa Bảy Chào)",
       "Đường Kênh Đội",
       "Đường Cầu Vuông-Cầu Đôi (Khu vực trạm Y Tế An Lục Long)",
-      "Đường Kênh 30/4"
+      "Đường Kênh 30/4",
+      "Đường lộ Ông Nhạc (khu vực bồn nước tập thể Ông Cư)",
+      "Đường Kênh Thanh Hòa"
     ]
   },
   "TN-NINHTHANH-2": {
@@ -5334,7 +5373,8 @@
       "Khu vực ấp 4 Tân Tây cũ",
       "cặp Sông Vàm Cỏ: ấp Mai Vàng",
       "Khu vực cặp Kênh 21: ấp Đông Hoà",
-      "Khu vực từ Cầu Rau Mà đến kênh Thầy Pháp cặp Sông Vàm Cỏ: ấp Mai Vàng"
+      "Khu vực từ Cầu Rau Mà đến kênh Thầy Pháp cặp Sông Vàm Cỏ: ấp Mai Vàng",
+      "Từ km 15 đến km+500 cặp QL 62 - ấp Công Bình"
     ],
     "loai_don_vi": "Xã"
   },
@@ -6690,6 +6730,27 @@
     "ma_dien_luc": "PB0603",
     "khu_pho": [
       "Hợp tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-NONGNGHIEPPHUNGAITRI": {
+    "ten_phuong": "Nông nghiệp Phú Ngãi Trị",
+    "ten_huyen": "Tầm Vu",
+    "ma_dien_luc": "PB0614",
+    "khu_pho": [
+      "Hợp tác"
+    ],
+    "loai_don_vi": "Xã"
+  },
+  "TN-THANMY": {
+    "ten_phuong": "Thận Mỹ",
+    "ten_huyen": "Tầm Vu",
+    "ma_dien_luc": "PB0614",
+    "khu_pho": [
+      "Đường Ấp Bình Thạnh 2 (khu vực Vựa rơm 9 Thành)",
+      "ấp Thanh Vĩnh Đông",
+      "Đường đan",
+      "Đường Lộ Thầy Ban (khu vực my home tramtram)"
     ],
     "loai_don_vi": "Xã"
   }
